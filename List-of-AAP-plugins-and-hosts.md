@@ -2,7 +2,7 @@
 
 | Original | Port | AAP version | AAP-LV2 version | build system | 
 |-|-|-|-|-|
-| ayumi (aap-lv2 example) | [aap-lv2](https://github.com/atsushieno/aap-lv2) | 0.7.4 | 0.2.4 | CMake |
+| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) (aap-lv2 example) | [aap-lv2](https://github.com/atsushieno/aap-lv2) | 0.7.4 | 0.2.4 | CMake |
 | [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2) | 0.7.4 | 0.2.4 | CMake |
 | [Fluidsynth](https://github.com/FluidSynth/fluidsynth) | [aap-lv2-fluidsynth](https://github.com/atsushieno/aap-lv2-fluidsynth) | 0.7.4 | 0.2.4 | fixed soundfont | CMake (takes long time) |
 | [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv20-sfizz) | 0.7.4 | 0.2.4 | fixed sfz file | CMake |
@@ -36,7 +36,7 @@
 
 ## JUCE Hosts
 
-| Host | Port | AAP version | AAP-JUCE version | build system | Notes |
+| Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
 | [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) | 0.7.4 | 0.4.4 | Projucer | |
 | [Helio Workstation](https://github.com/helio-fm/helio-workstation) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.6.20 | 0.3.0 | Projucer | |
