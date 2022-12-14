@@ -1,14 +1,14 @@
 ## LV2 Plugins
 
-| Original | Port | AAP version | AAP-LV2 version | build system | 
-|-|-|-|-|-|
-| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) (aap-lv2 example) | [aap-lv2](https://github.com/atsushieno/aap-lv2) | 0.7.4 | 0.2.4 | CMake |
-| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2) | 0.7.4 | 0.2.4 | CMake |
-| [Fluidsynth](https://github.com/FluidSynth/fluidsynth) | [aap-lv2-fluidsynth](https://github.com/atsushieno/aap-lv2-fluidsynth) | 0.7.4 | 0.2.4 | fixed soundfont | CMake (takes long time) |
-| [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv20-sfizz) | 0.7.4 | 0.2.4 | fixed sfz file | CMake |
-| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.7.4 | 0.2.4 | cerbero |
-| [Guitarix](https://github.com/brummer10/guitarix) | [aap-lv2-guitarix](https://github.com/atsushieno/aap-lv2-guitarix) | 0.7.4 | 0.2.4 | cerbero |
-| [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) | [aap-lv2-dragonfly-reverb](https://github.com/atsushieno/aap-lv2-dragonfly-reverb) | 0.7.4 | 0.2.4 | cerbero |
+| Original | Port | AAP version | AAP-LV2 version | build system | Notes |
+|-|-|-|-|-|-|
+| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.7.4 | 0.2.4 | CMake | |
+| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2) | 0.7.4 | 0.2.4 | CMake | |
+| [Fluidsynth](https://github.com/FluidSynth/fluidsynth) | [aap-lv2-fluidsynth](https://github.com/atsushieno/aap-lv2-fluidsynth) | 0.7.4 | 0.2.4 | CMake | build takes long time / fixed soundfont |
+| [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv20-sfizz) | 0.7.4 | 0.2.4 |  CMake | fixed sfz file |
+| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.7.4 | 0.2.4 | cerbero | |
+| [Guitarix](https://github.com/brummer10/guitarix) | [aap-lv2-guitarix](https://github.com/atsushieno/aap-lv2-guitarix) | 0.7.4 | 0.2.4 | cerbero | |
+| [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) | [aap-lv2-dragonfly-reverb](https://github.com/atsushieno/aap-lv2-dragonfly-reverb) | 0.7.4 | 0.2.4 | cerbero / somehow not working properly |
 
 ## JUCE Instrument Plugins
 
