@@ -23,7 +23,7 @@
 | [andes](https://github.com/artfwo/andes) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
-| [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.6.20 | 89f604f | CMake | Not working / actually CMake w/ additional steps |
+| [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.7.5-pre | 8e7d3b7 | CMake | actually CMake w/ additional steps |
 
 ## JUCE Effect Plugins
 
