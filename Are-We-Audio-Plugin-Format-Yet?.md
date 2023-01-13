@@ -12,16 +12,16 @@
 
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
-| state | o | partly | it should work |
-| presets | o | partly? | it should work |
+| state | o | it should work | it should work |
+| presets | o | o (almost) | o |
 | float parameters | o | o | o |
 | non-float parameters | - | - | - |
 | audio port config | - | - | - |
 | UI controller protocol | - | - | - |
 | in-plugin-process UI | - (waiting for controller API) | - | - |
 | cross-process UI | only experimental stub UI | - | - |
-| logging | (exists, but not good) | (up to core) | (up to core) |
-| offline rendering | - | - | - |
+| logging | (low quality) | (up to core) | (up to core) |
+| offline rendering | (it's just a flag, right?) | - | - |
 | processing tail | - | - | - |
 | transport control | - | - | - |
 
