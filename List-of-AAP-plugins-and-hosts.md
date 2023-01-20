@@ -6,7 +6,7 @@
 | [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2) | 0.7.4 | 0.2.4 | CMake | |
 | [Fluidsynth](https://github.com/FluidSynth/fluidsynth) | [aap-lv2-fluidsynth](https://github.com/atsushieno/aap-lv2-fluidsynth) | 0.7.4 | 0.2.4 | CMake | build takes long time / fixed soundfont |
 | [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv20-sfizz) | 0.7.4 | 0.2.4 |  CMake | fixed sfz file |
-| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.7.4 | 0.2.4 | cerbero | |
+| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.7.4 | 0.2.4 | CMake | |
 | [Guitarix](https://github.com/brummer10/guitarix) | [aap-lv2-guitarix](https://github.com/atsushieno/aap-lv2-guitarix) | 0.7.4 | 0.2.4 | cerbero | |
 | [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) | [aap-lv2-dragonfly-reverb](https://github.com/atsushieno/aap-lv2-dragonfly-reverb) | 0.7.4 | 0.2.4 | cerbero / somehow not working properly |
 
