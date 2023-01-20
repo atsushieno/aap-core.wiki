@@ -30,7 +30,7 @@
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
 | [witte/Eq](https://github.com/witte/Eq) | [aap-juce-witte-eq](https://github.com/atsushieno/aap-juce-witte-eq) | 0.6.20 | 0.3.0 | CMake | |
-| [ChowPhaser](https://github.com/jatinchowdhury18/ChowPhaser/) | [aap-juce-chow-phaser](https://github.com/atsushieno/aap-juce-chow-phaser) | 0.6.20 | 0.3.0 | CMake | |
+| [ChowPhaser](https://github.com/jatinchowdhury18/ChowPhaser/) | [aap-juce-chow-phaser](https://github.com/atsushieno/aap-juce-chow-phaser) | 0.7.5-pre | 0.4.4 | CMake | |
 | [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.7.4 | 0.4.4 | CMake | |
 | [SimpleReverb](https://github.com/szkkng/SimpleReverb) | [aap-juce-simple-reverb](https://github.com/atsushieno/aap-juce-simple-reverb) | 0.7.4 | 0.4.4 | CMake | |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.7.5-pre | 8e7d3b7 | CMake | |
