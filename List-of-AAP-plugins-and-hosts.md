@@ -16,7 +16,7 @@
 |-|-|-|-|-|-|
 | [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.7.4 | 0.4.4 | Projucer | |
 | [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.7.4 | 0.4.4 | CMake | |
-| [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug](https://github.com/atsushieno/aap-juce-adlplug) | 0.6.20 | 0.3.0 | Projucer | haven't worked on ADLplug yet |
+| [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug](https://github.com/atsushieno/aap-juce-adlplug) | 0.7.5-pre | 4564661 | Projucer | haven't worked on ADLplug yet |
 | [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.7.4 | 0.4.4 | CMake | |
 | [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.7.4 | 0.4.4 | CMake | |
 | [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.7.4 | 0.4.4 | Projucer | |
