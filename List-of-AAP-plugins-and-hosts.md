@@ -40,5 +40,5 @@
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
 | [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) | 0.7.4 | 0.4.4 | Projucer | |
-| [Helio Workstation](https://github.com/helio-fm/helio-workstation) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.6.20 | 0.3.0 | Projucer | |
+| [Helio Workstation](https://github.com/helio-fm/helio-workstation) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.7.5-pre | 223411 | (Projucer) | we use already generated gradle project (they exist in the original repo) |
 
