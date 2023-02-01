@@ -14,31 +14,31 @@
 
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
-| [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.7.4 | 0.4.4 | Projucer | ![aap-juce-obxd status](https://github.com/atsushieno/aap-juce-obxd/actions/workflows/actions.yml/badge.svg) |
-| [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.7.4 | 0.4.4 | CMake | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
-| [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug](https://github.com/atsushieno/aap-juce-adlplug) | 0.7.5-pre | 4564661 | Projucer | ![aap-juce-adlplug status](https://github.com/atsushieno/aap-juce-adlplug/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
-| [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.7.4 | 0.4.4 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
-| [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.7.4 | 0.4.4 | CMake | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
-| [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.7.4 | 0.4.4 | Projucer | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg) |
+| [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.7.5 | 0.4.5 | Projucer | ![aap-juce-obxd status](https://github.com/atsushieno/aap-juce-obxd/actions/workflows/actions.yml/badge.svg) |
+| [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
+| [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug](https://github.com/atsushieno/aap-juce-adlplug) | 0.7.5 | 0.4.5 | Projucer | ![aap-juce-adlplug status](https://github.com/atsushieno/aap-juce-adlplug/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
+| [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
+| [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
+| [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.7.5 | 0.4.5 | Projucer | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg) |
 | [andes](https://github.com/artfwo/andes) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
-| [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.7.5-pre | 8e7d3b7 | CMake | ![aap-juce-os251 status](https://github.com/atsushieno/aap-juce-os251/actions/workflows/actions.yml/badge.svg) <br /> actually CMake w/ additional steps |
+| [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-os251 status](https://github.com/atsushieno/aap-juce-os251/actions/workflows/actions.yml/badge.svg) <br /> actually CMake w/ additional steps |
 
 ## JUCE Effect Plugins
 
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
-| [witte/Eq](https://github.com/witte/Eq) | [aap-juce-witte-eq](https://github.com/atsushieno/aap-juce-witte-eq) | 0.7-5-pre | 3d5dcee | CMake | ![aap-juce-witte-eq status](https://github.com/atsushieno/aap-juce-witte-eq/actions/workflows/actions.yml/badge.svg) |
-| [ChowPhaser](https://github.com/jatinchowdhury18/ChowPhaser/) | [aap-juce-chow-phaser](https://github.com/atsushieno/aap-juce-chow-phaser) | 0.7.5-pre | 3d5dcee | CMake | ![aap-juce-chow-phaser status](https://github.com/atsushieno/aap-juce-chow-phaser/actions/workflows/actions.yml/badge.svg) |
-| [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.7.4 | 0.4.4 | CMake | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg) |
-| [SimpleReverb](https://github.com/szkkng/SimpleReverb) | [aap-juce-simple-reverb](https://github.com/atsushieno/aap-juce-simple-reverb) | 0.7.4 | 0.4.4 | CMake | ![aap-juce-simple-reverb status](https://github.com/atsushieno/aap-juce-simple-reverb/actions/workflows/actions.yml/badge.svg) |
-| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.7.5-pre | 8e7d3b7 | CMake | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
+| [witte/Eq](https://github.com/witte/Eq) | [aap-juce-witte-eq](https://github.com/atsushieno/aap-juce-witte-eq) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-witte-eq status](https://github.com/atsushieno/aap-juce-witte-eq/actions/workflows/actions.yml/badge.svg) |
+| [ChowPhaser](https://github.com/jatinchowdhury18/ChowPhaser/) | [aap-juce-chow-phaser](https://github.com/atsushieno/aap-juce-chow-phaser) | 0.7.5| 0.4.5 | CMake | ![aap-juce-chow-phaser status](https://github.com/atsushieno/aap-juce-chow-phaser/actions/workflows/actions.yml/badge.svg) |
+| [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg) |
+| [SimpleReverb](https://github.com/szkkng/SimpleReverb) | [aap-juce-simple-reverb](https://github.com/atsushieno/aap-juce-simple-reverb) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-simple-reverb status](https://github.com/atsushieno/aap-juce-simple-reverb/actions/workflows/actions.yml/badge.svg) |
+| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.7.5| 0.4.5 | CMake | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Hosts
 
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
-| [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) | 0.7.4 | 0.4.4 | Projucer | ![aap-juce-plugin-host status](https://github.com/atsushieno/aap-juce-plugin-host/actions/workflows/actions.yml/badge.svg) |
-| [Helio Workstation](https://github.com/helio-fm/helio-workstation) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.7.5-pre | 223411 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo) |
+| [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) | 0.7.5 | 0.4.5 | Projucer | ![aap-juce-plugin-host status](https://github.com/atsushieno/aap-juce-plugin-host/actions/workflows/actions.yml/badge.svg) |
+| [Helio Workstation](https://github.com/helio-fm/helio-workstation) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.7.5| 0.4.5 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo) |
 
