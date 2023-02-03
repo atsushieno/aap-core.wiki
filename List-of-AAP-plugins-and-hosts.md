@@ -34,6 +34,7 @@
 | [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg) |
 | [SimpleReverb](https://github.com/szkkng/SimpleReverb) | [aap-juce-simple-reverb](https://github.com/atsushieno/aap-juce-simple-reverb) | 0.7.5 | 0.4.5 | CMake | ![aap-juce-simple-reverb status](https://github.com/atsushieno/aap-juce-simple-reverb/actions/workflows/actions.yml/badge.svg) |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.7.5| 0.4.5 | CMake | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
+| [PeakEater](https://github.com/vvvar/PeakEater) | [aap-juce-peak-eater](https://github.com/atsushieno/aap-juce-peak-eater) | 0.7.5 | 0.4.5+ (6143d09) | CMake | ![aap-juce-peak-eater status](https://github.com/atsushieno/aap-juce-peak-eater/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Hosts
 
