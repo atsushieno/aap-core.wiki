@@ -1,3 +1,13 @@
+## In short words
+
+- Is it usable on DAWs?
+  - Not really.
+- What can AAP do now?
+  - It works as a MidiDeviceService (sometimes drops notes).
+  - It can take audio and MIDI inputs and generate audio outputs,
+    - statically with no problem.
+    - dynamically, in general works but could involve glitch noises.
+
 ## Core features
 
 | Feature | API/Core | LV2 | JUCE |
