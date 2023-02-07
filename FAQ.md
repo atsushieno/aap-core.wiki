@@ -37,7 +37,7 @@ AAP does not aim to just be a plugin format in-theory, but with the actual **plu
 
 AAP is still under heavy development, and also lacks viable products as an audio plugin format. However, things are partially working.
 
-Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, Fluidsynth, OB-Xd, Dexed, ADLplug, Odin2, Vitaloid (my Android port of Vital OSS) etc. as MIDI instruments.
+Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, Fluidsynth, OB-Xd, Dexed, ADLplug, Odin2, Vitaloid (my Android port of Vital OSS) etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken.)
 
 ## Community
 
