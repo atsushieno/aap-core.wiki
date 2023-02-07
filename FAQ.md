@@ -135,7 +135,7 @@ We just haven't investigated it. That means, we are not sure how much we could o
 
 AAP does support extensions, and it should offer extension features to preserve API compatibility. Though we keep breaking the core API and it would take a while until we finalize the API.
 
-Also, due to the nature of host-plugin relationship in isolated processes, our extension API actually involves some implementation code. See [Technical Details](#technical%20details) section to learn more about "AAPXS".
+Also, due to the nature of host-plugin relationship in isolated processes, our extension API actually involves some implementation code. See [Technical Details](#technical-details) section to learn more about "AAPXS".
 
 ### Does AAP use Oboe?
 
@@ -162,7 +162,7 @@ UMP is *the* event message structure. Parameter changes are sent as Universal Sy
 
 ### Does AAP support realtime audio processing?
 
-The answer is going to be complicated but in short: **not now**. Because it is impossible. See [Technical Details](#technical%20details) section on why.
+The answer is going to be complicated but in short: **not now**. Because it is impossible. See [Technical Details](#technical-details) section on why.
 
 ### What kind of GUI does AAP support?
 
