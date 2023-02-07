@@ -141,6 +141,7 @@ Also, due to the nature of host-plugin relationship in isolated processes, our e
 
 AAP as an audio plugin format does *not* depend on Oboe. It is quite common to any audio plugin format, even including their implementation SDKs. It is because audio I/O and MIDI I/O are what DAWs deal with. Audio plugin SDKs usually deal only with binary memory stream for both audio and MIDI data. That's why typical audio plugin format API is cross platform (until they deal with GUI).
 
+AAP MidiDeviceService is different. It works as a MIDI output device, which generates audio outputs. Thus we make full use of Oboe there.
 
 ## Features
 
