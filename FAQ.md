@@ -68,7 +68,7 @@ Note that ports do not mean they are usable on all features the original project
 
 ### Are there available DAWs that support AAP?
 
-It is not practically usable, but you can experience my AAP integration to [Helio Workstation]https://helio.fm/), a JUCE-based DAW: [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio)
+It is not practically usable, but you can experience my AAP integration to [Helio Workstation](https://helio.fm/), a JUCE-based DAW: [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio)
 
 [Tracktion Engine](https://github.com/Tracktion/tracktion_engine/) is also known to build on Android, so there are more potential.
 
