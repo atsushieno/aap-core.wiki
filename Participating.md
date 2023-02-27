@@ -43,7 +43,7 @@ We cannot promise when we will reach version 1.0. Once we reach version 1.0 then
 We ask you to agree to the following terms:
 
 1. For code contribution to AAP projects such as aap-core, aap-lv2, aap-juce, and the existing plugins, we ask you to agree to provide your contributions in licenses that are compatible with [the MIT license](https://opensource.org/licenses/MIT). We would like to preserve opportunity for anyone (including the maintainers) to build commercial products. If you don't agree with that, you could keep your own fork (but I'm sure it is annoying to keep things in sync with upstream).
-2. We have Community Code of Conduct and we ask you to follow it.
+2. We have Community Code of Conduct and we ask you to follow it (!!!TBD!!! an idea is to reuse [Contributor Covenant Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)).
 
 There are some additional policies that you would anticipate:
 
