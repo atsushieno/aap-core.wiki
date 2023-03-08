@@ -42,5 +42,6 @@
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
 | [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) | 0.7.5 | 0.4.5 | Projucer | ![aap-juce-plugin-host status](https://github.com/atsushieno/aap-juce-plugin-host/actions/workflows/actions.yml/badge.svg) |
+| AAP simple plugin host | [aap-simple-plugin-host](https://github.com/atsushieno/aap-simple-plugin-host) | 0.7.6-pre | * | CMake | ![aap-simple-plugin-host status](https://github.com/atsushieno/aap-simple-plugin-host/actions/workflows/actions.yml/badge.svg) |
 | [Helio Workstation](https://github.com/helio-fm/helio-workstation) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.7.5| 0.4.5 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo) |
 
