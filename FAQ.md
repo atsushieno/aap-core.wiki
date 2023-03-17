@@ -199,7 +199,7 @@ Because they are "the top two". As far as I have searched around GitHub reposito
 
 There are much less audio plugin projects that are implemented in direct VST3 API. So as CLAP. While there are many people who find that CLAP is a future, they do not really implement CLAP plugins in CLAP API.
 
-Having said that, we are still seeking for CLAP integration on occasion, for host developers' sake. CLAP is one of the best suited plugin solution for embedded to host apps.
+Having said that, we are still seeking for CLAP integration on occasion, for host developers' sake. CLAP is one of the best suited plugin solution for embedding to host apps.
 
 ### I figured that everything is so hacky. I don't think it is a good approach. Why don't you build a solid foundation first?
 
