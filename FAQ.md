@@ -267,3 +267,11 @@ AAPXS involves some implementation code, unlike extension API in other plugin fo
 It feels like we are inventing another wheel for serialization format in AAPXS. It is true in a sense, but since it is not that complicated, it should not be of a lot of problem. It is rather problematic to incorporate protocol buffer library into `libandroidaudioplugin.so`.
 
 AIDL is good for protocols where all plugins and hosts implement everything, or it is okay if we can implement different Services for each AIDL. Apparently the latter is not true for AAP - there should not be too many IPC connections. If we define all extensibility in AIDL, that would mean every DAW and plugin needs to update the implementation whenever a new extension API appears (and not all extensions are "official"). They would work without missing service methods support, but the AIDL will be kept updated frequently and it will mess implementing service or your binder proxy.
+
+### Why do we have to export plugin metadata as in XML? Couldn't you choose better data format like JSON?
+
+The answer is twofolds. We provide plugin metadata as Android Service metadata. It can be queried by `PackageManager.queryIntentServices()`. It returns the XML metadata content that is referenced from `AndroidManifest.xml` without instantiating the plugin.
+
+If we decided to let each AAP plugin to return metadata by code, it would have been required to instantiate each plugin (or plugin factory, like what CLAP does) and that prevents fast plugin scanning. VST3 had similar slow scanning problem until 3.7.6 that started to support metadata in JSON (opt-in feature).
+
+And interestingly XML is the only format Android system allows to return the metadata content. We cannot choose JSON etc. for that reason. The acceptable content size seems to keep shrinking, so at some stage we might have to remove some parts from `aap_metadata.xml` (e.g. `<parameters>` are already optional and can be dynamically populated in code), but the basica policy to provide metadata with XML won't change.
