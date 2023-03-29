@@ -44,9 +44,9 @@
 | cross-process latency | - (involves locks) | (up to core) | (up to core) |
 | latency reports | - | - | - |
 
-## Application (seealso [List of AAP plugins and hosts](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts)
+## Application (seealso [List of AAP plugins and hosts](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts))
 
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
 | plugin | o | o | o |
-| host | no stable API yet | any portable host to mobile? | hosting API exists, [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host)(awkward), [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host)(normative) |
+| host | no stable API yet | any portable host to mobile? | hosting API exists, [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) (awkward), [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) (normative) |
