@@ -44,7 +44,7 @@
 | cross-process latency | - (involves locks) | (up to core) | (up to core) |
 | latency reports | - | - | - |
 
-## Application
+## Application (seealso [List of AAP plugins and hosts](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts)
 
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
