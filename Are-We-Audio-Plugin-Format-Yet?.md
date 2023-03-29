@@ -1,12 +1,12 @@
 ## In short words
 
 - Is it usable on DAWs?
-  - Not really.
+  - Not really, but [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) can be seen as an integration example.
 - What can AAP do now?
-  - It works as a MidiDeviceService (sometimes drops notes).
-  - It can take audio and MIDI inputs and generate audio outputs,
+  - It works as a MidiDeviceService (depending on client, sometimes it may drop notes).
+  - It can take audio and MIDI inputs and generate audio outputs
     - statically with no problem.
-    - dynamically, in general works but could involve glitch noises.
+    - dynamically, in general works but could involve glitch noises, depending on client app and other apps (e.g. when there is running MidiDeviceService that also occupies AAudio).
 
 ## Core features
 
@@ -27,11 +27,12 @@
 | float parameters | o | o | o |
 | non-float parameters | - | - | - |
 | audio port config | - | - | - |
-| UI controller protocol | - | - | - |
-| in-plugin-process UI | - (waiting for controller API) | - | - |
-| cross-process UI | only experimental stub UI | - | - |
+| UI controller protocol | work just started | (up to core) | (up to core) |
+| in-plugin-process UI | discouraged (security reason) | UIs vary on each plugin | juce_gui_basics only works as Activity (JUCE issue) |
+| cross-process UI | only basic MIDI (1.0/2.0) sender works | (ditto) | (ditto) |
 | logging | (low quality) | (up to core) | (up to core) |
-| offline rendering | (it's just a flag, right?) | - | - |
+| tracing | o | o | o |
+| offline rendering | - (it's just a flag, right?) | - | - |
 | processing tail | - | - | - |
 | transport control | - | - | - |
 
@@ -39,7 +40,7 @@
 
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
-| processes within 10msec. | it is about impl. | TBD | o (looks good) |
+| processes within 1msec. | o | o | o |
 | cross-process latency | - (involves locks) | (up to core) | (up to core) |
 | latency reports | - | - | - |
 
@@ -48,5 +49,4 @@
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
 | plugin | o | o | o |
-| host | no stable API yet | any portable host to mobile? | hosting API exists, AudioPluginHost is unstable |
-
+| host | no stable API yet | any portable host to mobile? | hosting API exists, [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host)(awkward), [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host)(normative) |
