@@ -64,7 +64,7 @@ I should be making money and make AAP ecosystem sustainable, but so far everythi
 
 [There are many](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts) !
 
-Note that ports do not mean they are usable on all features the original projects (LV2 or JUCE) offer (most notably, there is no GUI support).
+Note that ports do not mean they are usable on all features the original projects (LV2 or JUCE) offer (most notably, there is no GUI ports in AAP context, while those JUCE standalone apps run their UI: `juce_gui_basics` does not implement Android UI embedding).
 
 ### Are there available DAWs that support AAP?
 
@@ -167,9 +167,16 @@ The answer is going to be complicated but in short: **not now**. Because it is i
 
 ### What kind of GUI does AAP support?
 
-AAP does NOT support GUI integration yet. It has been on our stack [for multiple years](https://github.com/atsushieno/aap-core/issues/34) (almost since the beginning in 2019) and we will eventually support it. Probably in both local in-process GUI and remote out-process GUI.
+Since early 2023 AAP has half-baked GUI support in two ways so far:
 
-Usually, audio plugin GUIs developed for desktop are awful on mobile platforms. Their UI should be optimal for different form factors.
+- Web UI through `WebView` and `JavaScriptInterface`: host instantiates plugin UI, the UI controls the plugin remotely.
+- hacky Native UI through `SYSTEM_ALERT_WINDOW`: plugin instantiates the UI through host's requests (via GUI extension). It is a discouraged approach by Android platform.
+
+See [docs/design/GUI.md](https://github.com/atsushieno/aap-core/blob/main/docs/design/GUI.md) for details.
+
+Note that usually audio plugin GUIs that were developed for desktop are awful on mobile platforms. You cannot really control those small knobs using fingers (your finger will hide them from your sight) and every control will be coarse. Their UI should be optimal for different form factors.
+
+There should be many things we could learn from AudioUnit V3 on iOS, not from those desktop plugin formats.
 
 ## Rationale
 
