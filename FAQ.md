@@ -131,6 +131,10 @@ When we want to "port" some existing audio plugin to another plugin format, we u
 
 We just haven't investigated it. That means, we are not sure how much we could offer for LV2 hosting that wraps AAP, and gain any benefit. We are not aware of any DAW that supports LV2 *and* runs on Android (unlike JUCE apps like Helio Workstation). It does not seem easy to port plugin hosts like [Carla](https://github.com/falkTX/Carla) to Android; @atsushieno had a quick look and quickly gave up.
 
+### aap-juce brings in more problems than aap-lv2. But starting JUCE 7.0, LV2 is supported. Can't we just unify everything into aap-lv2?
+
+The answer is NO - aap-lv2 is more or less a wrapper solution that makes use of LV2 SDK (serd/sord/lilv) and the actual plugin implementation may bring in their own problems and limitations. JUCE brings in the same problems and limitations that aap-juce addresses (or tries to address). In the end, "aap-lv2 for JUCE" will result in what current aap-juce looks like.
+
 ### Is AAP an extensible plugin format?
 
 AAP does support extensions, and it should offer extension features to preserve API compatibility. Though we keep breaking the core API and it would take a while until we finalize the API.
@@ -177,6 +181,12 @@ See [docs/design/GUI.md](https://github.com/atsushieno/aap-core/blob/main/docs/d
 Note that usually audio plugin GUIs that were developed for desktop are awful on mobile platforms. You cannot really control those small knobs using fingers (your finger will hide them from your sight) and every control will be coarse. Their UI should be optimal for different form factors.
 
 There should be many things we could learn from AudioUnit V3 on iOS, not from those desktop plugin formats.
+
+### Looks like there are many JUCE plugin ports to AAP. Can we use their GUI on AAP as the "native UI" ?
+
+Sadly the answer is NO. JUCE GUI is usually implemented using `juce_gui_basics` module, and its Android support works like that (1) it always works as `JuceActivity`, and (2) the only Activity that JUCE application runs is `JuceActivity` even if you specify otherwise on `AndroidManifest.xml` (JUCE initializer invalidates the main launcher activity and switch the current activity to its own).
+
+To make JUCE GUI working, we will have to make a lot of changes to JUCE, which will result in some fork that is hard to maintain. It is still an option, considering that we were planning to use [juce_emscripten](https://github.com/Dreamtonics/juce_emscripten) for Web UI integration, but @atsushieno will not have engineering resource enough to work on it.
 
 ## Rationale
 
