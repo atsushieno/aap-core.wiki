@@ -1,4 +1,4 @@
-Welcome to the android-audio-plugin-framework wiki!
+Welcome to the Audio Plugins For Android wiki!
 
 [Are We Audio Plugin Format Yet?](Are-We-Audio-Plugin-Format-Yet%3F)
 
