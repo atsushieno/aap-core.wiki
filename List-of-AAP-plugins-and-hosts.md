@@ -24,7 +24,8 @@
 | [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-os251 status](https://github.com/atsushieno/aap-juce-os251/actions/workflows/actions.yml/badge.svg) <br /> actually CMake w/ additional steps / UI is broken since 0.4.6 |
-| [Xenos](https://github.com/raphaelradna/xenos) | [aap-juce-xenos](https://github.com/atsushieno/aap-juce-xenos) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-peak-xenos status](https://github.com/atsushieno/aap-juce-xenos/actions/workflows/actions.yml/badge.svg) |
+| [Xenos](https://github.com/raphaelradna/xenos) | [aap-juce-xenos](https://github.com/atsushieno/aap-juce-xenos) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-xenos status](https://github.com/atsushieno/aap-juce-xenos/actions/workflows/actions.yml/badge.svg) |
+| [DDSP-VST](https://github.com/magenta/ddsp-vst) | [aap-juce-ddsp](https://github.com/atsushieno/aap-juce-ddsp) | 0.7.7-pre | e7de989 | CMake | ![aap-juce-ddsp status](https://github.com/atsushieno/aap-juce-ddsp/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Effect Plugins
 
