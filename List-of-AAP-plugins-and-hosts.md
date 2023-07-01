@@ -9,6 +9,7 @@
 | [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.7.6 | 0.2.6 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
 | [Guitarix](https://github.com/brummer10/guitarix) | [aap-lv2-guitarix](https://github.com/atsushieno/aap-lv2-guitarix) | 0.7.6 | 0.2.6 | cerbero | ![aap-lv2-guitarix status](https://github.com/atsushieno/aap-lv2-guitarix/actions/workflows/actions.yml/badge.svg) |
 | [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) | [aap-lv2-dragonfly-reverb](https://github.com/atsushieno/aap-lv2-dragonfly-reverb) | 0.7.6 | 0.2.6 | cerbero | ![aap-lv2-dragonfly-reverb status](https://github.com/atsushieno/aap-lv2-dragonfly-reverb/actions/workflows/actions.yml/badge.svg) <br /> somehow not working properly |
+| [AIDA-X](https://github.com/AidaDSP/aida-x) | [aap-lv2-aida-x](https://github.com/atsushieno/aap-lv2-aida-x) | 0.7.7-pre | 0.2.7-pre | CMake | ![aap-lv2-aida-x status](https://github.com/atsushieno/aap-lv2-aida-x/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Instrument Plugins
 
