@@ -196,6 +196,8 @@ People are tempted to discuss like that. But none of those who state like that a
 
 Apple came up with their complete answer: AUv3. It is a different plugin format than AUv2. They are incompatible. AUv3 is not a privileged solution on iOS - except for GUI overlay etc. It has to deal with isolated processes from the ground, at the cost from isolated processes. People often find it awkward, but that had to be done. It's like we cannot go back to HTTP without S. AAP is at a similar position.
 
+IPCs bring in different design considerations compared to mere function calls/callbacks. For example, CLAP "threadpool" extension assumes that calling back and forth between host and client within realtime processing costs almost nothing. But think about the cost of those roundtrip calls on mobile platforms - they cost a lot. Basically AAP considers there should be only one IPC call for each audio processing call (details mentioned later).
+
 Likewise, WebAudioModules would never happened if any of the existing plugin formats worked.
 
 In practice, when people say "we should not invent another audio plugin format", there would be three kinds of people. Here are the answers to each:
