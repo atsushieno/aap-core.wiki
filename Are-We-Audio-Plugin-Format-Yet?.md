@@ -28,13 +28,13 @@
 | non-float parameters | - | - | - |
 | audio port config | - | - | - |
 | UI controller protocol | work just started | (up to core) | (up to core) |
-| in-plugin-process UI | discouraged (security reason) | technically not implemented yet / UIs vary on each plugin | juce_gui_basics only works as Activity (JUCE issue) |
+| in-plugin-process UI | o (custom View, Android11+) | LV2UI does not support Android (LV2 issue) | juce_gui_basics only works as Activity (JUCE issue) |
 | cross-process UI | only basic MIDI (1.0/2.0) sender works | (ditto) | (ditto) |
 | logging | (low quality) | (up to core) | (up to core) |
 | tracing | o | o | o |
 | offline rendering | - (it's just a flag, right?) | - | - |
 | processing tail | - | - | - |
-| transport control | - | - | - |
+| transport control | o (UMP Flex Data) | - | - |
 
 ## Performance
 
