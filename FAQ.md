@@ -171,10 +171,10 @@ The answer is going to be complicated but in short: **not now**. Because it is i
 
 ### What kind of GUI does AAP support?
 
-Since early 2023 AAP has half-baked GUI support in two ways so far:
+Since early 2023 AAP has preliminary GUI support in two ways so far:
 
 - Web UI through `WebView` and `JavaScriptInterface`: host instantiates plugin UI, the UI controls the plugin remotely.
-- hacky Native UI through `SYSTEM_ALERT_WINDOW`: plugin instantiates the UI through host's requests (via GUI extension). It is a discouraged approach by Android platform.
+- Native UI through `SurfaceControlViewHost`: plugin instantiates the UI through host's requests (via GUI extension). It makes use of Android 11 API. We offer our default native UI implementation based on Jetpack Compose.
 
 See [docs/design/GUI.md](https://github.com/atsushieno/aap-core/blob/main/docs/design/GUI.md) for details.
 
@@ -293,3 +293,9 @@ The answer is twofolds. We provide plugin metadata as Android Service metadata. 
 If we decided to let each AAP plugin to return metadata by code, it would have been required to instantiate each plugin (or plugin factory, like what CLAP does) and that prevents fast plugin scanning. VST3 had similar slow scanning problem until 3.7.6 that started to support metadata in JSON (opt-in feature).
 
 And interestingly XML is the only format Android system allows to return the metadata content. We cannot choose JSON etc. for that reason. The acceptable content size seems to keep shrinking, so at some stage we might have to remove some parts from `aap_metadata.xml` (e.g. `<parameters>` are already optional and can be dynamically populated in code), but the basic policy to provide metadata with XML won't change.
+
+### What is SurfaceControlViewHost and how does that matter on GUI support?
+
+[`SurfaceControlViewHost`](https://developer.android.com/reference/android/view/SurfaceControlViewHost) is a (somewhat) new API in Android 11 that lets an application to serve its own UI hosted by another application. It makes use of `SurfaceView` at "client" side whose content can be transmitted via Binder connection. For more details, [this blog post](https://commonsware.com/blog/2020/03/27/peek-surfacecontrolviewhost-android-r.html) would help you understand it well. 
+
+Before we adopt this SurfaceControlViewHost, we implemented GUI based on SystemAlertWindow. But it is not a recommended practice and involves users' special permissions (like IME applications or Facebook Messenger chat head).
