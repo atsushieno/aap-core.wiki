@@ -34,7 +34,7 @@
 | tracing | o | o | o |
 | offline rendering | - (it's just a flag, right?) | - | - |
 | processing tail | - | - | - |
-| transport control | o (UMP Flex Data) | - | - |
+| transport control | send UMP Flex Data (Tempo/TimeSig etc.) maybe? | - | - |
 
 ## Performance
 
