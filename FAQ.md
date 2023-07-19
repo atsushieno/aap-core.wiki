@@ -21,7 +21,8 @@ On desktop PC world, there are some popular audio plugin formats:
 
 - VST(2 or 3) by Steinberg
 - AudioUnit (AU, v2 or v3) by Apple
-- Some community driven plugin formats like LV2 (popular on Linux), WebAudioModules (Web), and CLAP
+- CLAP by Bitwig
+- Some community driven plugin formats like LV2 (popular on Linux) and WebAudioModules (Web)
 
 AAP is the only audio plugin format on Android (I'd say). The reason why Android does not have any audio plugin format is that those traditional ones (VST2/3, AUv2, LV2, CLAP, ...) are designed to work only on desktop OSes (we mention more about it at [the "Rationale"](#rationale) section). Apple's AUv3 is the only exception; it is designed to work on iOS. AAP stands at similar position to AUv3.
 
@@ -47,7 +48,7 @@ There is no one I believe. Note that AAP is not practically usable yet.
 
 ### Where are AAP community people around?
 
-Expecting community while there is no user...? Well, there could be developer community. Though again, no there isn't yet. @atsushieno is the only developer so far. The GitHub repositories are the official places that handles bug reports (issues), development (pull requests), and discussions. We always welcome contibution, helps and joining development.
+Expecting community while there is no user...? Well, there could be developer community. Though again, no there isn't yet. @atsushieno is the only developer so far. The GitHub repositories are the official places that handles bug reports (issues), development (pull requests), and discussions. We always welcome contribution, helps and joining development.
 
 However there are handful of people who told @atsushieno that they are interested in AAP. @atsushieno is around some audio dev. community and would answer to questions there too. See [the user profile](https://github.com/atsushieno/) to find those.
 
