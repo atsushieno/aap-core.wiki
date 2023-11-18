@@ -146,7 +146,7 @@ Also, due to the nature of host-plugin relationship in isolated processes, our e
 
 AAP as an audio plugin format does *not* depend on Oboe. It is quite common to any audio plugin format, even including their implementation SDKs. It is because audio I/O and MIDI I/O are what DAWs deal with. Audio plugin SDKs usually deal only with binary memory stream for both audio and MIDI data. That's why typical audio plugin format API is cross platform (until they deal with GUI).
 
-AAP MidiDeviceService is different. It works as a MIDI output device, which generates audio outputs. Thus we make full use of Oboe there.
+AAP default plugin manager (`androidaudioplugin-manager.aar`) and MidiDeviceService (`androidaudioplugin-midi-device-service.aar`) are different. For instance, the latter works as a MIDI output device, which generates audio outputs. Thus we make full use of Oboe there.
 
 ## Features
 
@@ -169,6 +169,8 @@ UMP is *the* event message structure. Parameter changes are sent as Universal Sy
 ### Does AAP support realtime audio processing?
 
 The answer is going to be complicated but in short: **not now**. Because it is impossible. See [Technical Details](#technical-details) section on why.
+
+Having said that, AAP is designed to be really close to realtime safe.
 
 ### What kind of GUI does AAP support?
 
@@ -204,20 +206,20 @@ Likewise, WebAudioModules would never happened if any of the existing plugin for
 In practice, when people say "we should not invent another audio plugin format", there would be three kinds of people. Here are the answers to each:
 
 - "We don't want to build for multiple plugin formats unnecessarily" => it does not apply if there is *no* alternative format. AAP is so far the only one solution for Android. You build AAP, or you don't support Android.
-- "We don't want to write code for another plugin format" => people already don't. They use multi-plugin-format exporters like JUCE, DPF, FAUST, MATLAB etc. See how the emerging CLAP plugins have been built. We offer entry slot for JUCE and LV2 (thus indirectly DPF too). You can use them to program your plugin, then build the AAP version using aap-juce or aap-lv2.
+- "We don't want to write code for another plugin format" => people already don't. They use multi-plugin-format exporters like JUCE, DPF, FAUST, MATLAB etc. See how CLAP plugins have been built. We offer entry slot for JUCE and LV2 (thus indirectly DPF too). You can use them to program your plugin, then build the AAP version using aap-juce or aap-lv2.
 - "We don't want to depend on a plugin format that may vanish and the plugin binaries became useless" => true, though plugins with sources lived longer, and binaries would not die that soon as long as the DAWs and the plugins remain on the platform. On mobile OSes you should probably rather worry about apps vanishing from the platform due to the platform updates. arm32 is already dead, and Android 14 will be arm64-only on Arm architectures.
 
 ### Isn't Google supposed to provide such a format?
 
-Considering that AAP is at similar position to AUv3, maybe? But note that AU is the only plugin format that the platformer designed the API. (Well, Microsoft also had DirectX plugins in the past, in case you care). Essentially, anyone could work on such a project.
+Considering that AAP is at similar position to AUv3, maybe? But note that AU is the only plugin format that the platformer designed the API. (Well, Microsoft also had DirectX plugins in the past, in case you care.) Essentially, anyone could work on such a project.
 
-### Why are JUCE and LV2 supported? How about VST3, or CLAP?
+### Why are only JUCE and LV2 supported? How about VST3, or CLAP?
 
 Because they are "the top two". As far as I have searched around GitHub repositories, JUCE is the most used audio plugin SDK by the audio plugin projects out there. LV2 is next. Of course they live in different tiers (JUCE is not a plugin format and LV2 specification is not an SDK), but from our (plugin porters') point of view, these two are the most beneficial.
 
-[DPF](https://github.com/DISTRHO/DPF/) probably comes next. But since we already support LV2, DPF is already covered via LV2. We do have aap-lv2-dragonfly-reverb and aap-lv2-string-machine.
+[DPF](https://github.com/DISTRHO/DPF/) probably comes next. But since we already support LV2, DPF is already covered via LV2. We do have aap-lv2-dragonfly-reverb, aap-lv2-string-machine, and aap-lv2-aida-x.
 
-There are much less audio plugin projects that are implemented in direct VST3 API. So as CLAP. While there are many people who find that CLAP is a future, they do not really implement CLAP plugins in CLAP API.
+There are much less audio plugin projects that are implemented in direct VST3 API. So as CLAP. While there are many people who find that CLAP is a future, they do not really implement CLAP plugins in CLAP API. (Their community has been actively trying to make it realize with clap-wrappers.)
 
 Having said that, we are still seeking for CLAP integration on occasion, for host developers' sake. CLAP is one of the best suited plugin solutions for embedding to host apps.
 
@@ -263,7 +265,7 @@ In short: Binder itself is, but we cannot benefit from it, at least yet.
 
 More sophisticated answer:
 
-Binder after Android 8.0 is implemented to work in realtime manner. However, Binder does not support realtime processing for general application, while it is technically possible(!). There is a bit more detailed description on [AOSP website](https://source.android.com/docs/core/architecture/hidl/binder-ipc#rt-priority). Their audio related services could benefit from it, but our apps that depend on framework `/dev/binder` cann't.
+Binder after Android 8.0 is implemented to work in realtime manner. However, Binder does not support realtime processing for general application, while it is technically possible(!). There is a bit more detailed description on [AOSP website](https://source.android.com/docs/core/architecture/hidl/binder-ipc#rt-priority). Their audio related services could benefit from it, but our apps that depend on framework `/dev/binder` cannot.
 
 When a Binder IPC is not realtime safe, it involves a lot of mutexes, which means no-go for realtime audio.
 
@@ -293,7 +295,7 @@ AIDL is good for protocols where all plugins and hosts implement everything, or 
 
 The answer is twofolds. We provide plugin metadata as Android Service metadata. It can be queried by `PackageManager.queryIntentServices()`. It returns the XML metadata content that is referenced from `AndroidManifest.xml` without instantiating the plugin.
 
-If we decided to let each AAP plugin to return metadata by code, it would have been required to instantiate each plugin (or plugin factory, like what CLAP does) and that prevents fast plugin scanning. VST3 had similar slow scanning problem until 3.7.6 that started to support metadata in JSON (opt-in feature).
+If we decided to let each AAP plugin to return metadata by code, it would have been required to instantiate each plugin (or plugin factory, like what CLAP does) and that prevents fast plugin scanning. VST3 had similar slow scanning problem until 3.7.6, and then it started to support metadata in JSON (opt-in feature).
 
 And interestingly XML is the only format Android system allows to return the metadata content. We cannot choose JSON etc. for that reason. The acceptable content size seems to keep shrinking, so at some stage we might have to remove some parts from `aap_metadata.xml` (e.g. `<parameters>` are already optional and can be dynamically populated in code), but the basic policy to provide metadata with XML won't change.
 
