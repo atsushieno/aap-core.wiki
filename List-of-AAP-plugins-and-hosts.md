@@ -2,14 +2,14 @@
 
 | Original | Port | AAP version | AAP-LV2 version | build system | Notes |
 |-|-|-|-|-|-|
-| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.7.8 | 0.2.8 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
-| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.7.8 | 0.2.8 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
+| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.8.0 | 0.3.0 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
+| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.8.0 | 0.3.0 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
 | [Fluidsynth](https://github.com/FluidSynth/fluidsynth) | [aap-lv2-fluidsynth](https://github.com/atsushieno/aap-lv2-fluidsynth) | 0.7.7 | 0.2.7 | CMake | ![aap-lv2-fluidsynth status](https://github.com/atsushieno/aap-lv2-fluidsynth/actions/workflows/actions.yml/badge.svg) <br />build takes long time / fixed soundfont |
-| [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.7.8 | 0.2.8 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> fixed sfz file |
-| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.7.8 | 0.2.8 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
-| [Guitarix](https://github.com/brummer10/guitarix) | [aap-lv2-guitarix](https://github.com/atsushieno/aap-lv2-guitarix) | 0.7.7 | 0.2.7 | cerbero | ![aap-lv2-guitarix status](https://github.com/atsushieno/aap-lv2-guitarix/actions/workflows/actions.yml/badge.svg) |
-| [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) | [aap-lv2-dragonfly-reverb](https://github.com/atsushieno/aap-lv2-dragonfly-reverb) | 0.7.7 | 0.2.7 | cerbero | ![aap-lv2-dragonfly-reverb status](https://github.com/atsushieno/aap-lv2-dragonfly-reverb/actions/workflows/actions.yml/badge.svg) <br /> somehow not working properly |
-| [AIDA-X](https://github.com/AidaDSP/aida-x) | [aap-lv2-aida-x](https://github.com/atsushieno/aap-lv2-aida-x) | 0.7.7 | 0.2.7 | CMake | ![aap-lv2-aida-x status](https://github.com/atsushieno/aap-lv2-aida-x/actions/workflows/actions.yml/badge.svg) |
+| [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.8.0 | 0.3.0 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> fixed sfz file |
+| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.8.0 | 0.2.8 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
+| [Guitarix](https://github.com/brummer10/guitarix) | [aap-lv2-guitarix](https://github.com/atsushieno/aap-lv2-guitarix) | 0.8.0 | 0.3.0 | cerbero | ![aap-lv2-guitarix status](https://github.com/atsushieno/aap-lv2-guitarix/actions/workflows/actions.yml/badge.svg) |
+| [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) | [aap-lv2-dragonfly-reverb](https://github.com/atsushieno/aap-lv2-dragonfly-reverb) | 0.8.0 | 0.3.0 | cerbero | ![aap-lv2-dragonfly-reverb status](https://github.com/atsushieno/aap-lv2-dragonfly-reverb/actions/workflows/actions.yml/badge.svg) <br /> somehow not working properly |
+| [AIDA-X](https://github.com/AidaDSP/aida-x) | [aap-lv2-aida-x](https://github.com/atsushieno/aap-lv2-aida-x) | 0.8.0 | 0.3.0 | CMake | ![aap-lv2-aida-x status](https://github.com/atsushieno/aap-lv2-aida-x/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Instrument Plugins
 
@@ -17,8 +17,8 @@
 |-|-|-|-|-|-|
 | [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.7.8 | 0.4.8 | Projucer | ![aap-juce-obxd status](https://github.com/atsushieno/aap-juce-obxd/actions/workflows/actions.yml/badge.svg) |
 | [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.7.7 | 0.4.7 | CMake | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
-| [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.7.8 | 0.4.8 | CMake | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
-| [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.7.7 | 0.4.7 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
+| [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
+| [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
 | [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.7.7 | 0.4.7 | CMake | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
 | [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.7.7 | 0.4.7 | Projucer | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg) |
 | [andes](https://github.com/artfwo/andes) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
@@ -45,7 +45,7 @@
 
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
-| [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) | 0.7.7 | 0.4.7 | Projucer | ![aap-juce-plugin-host status](https://github.com/atsushieno/aap-juce-plugin-host/actions/workflows/actions.yml/badge.svg) |
-| AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.7.8 | 0.4.8 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
+| [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host-cmake) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-plugin-host-cmake status](https://github.com/atsushieno/aap-juce-plugin-host-cmake/actions/workflows/actions.yml/badge.svg) |
+| AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
 | [Helio Workstation](https://github.com/helio-fm/helio-workstation) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.7.8 | 0.4.8 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo) |
 
