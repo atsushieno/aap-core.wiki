@@ -27,7 +27,7 @@
 | [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-os251 status](https://github.com/atsushieno/aap-juce-os251/actions/workflows/actions.yml/badge.svg) <br /> actually CMake w/ additional steps / UI is broken since 0.4.6 |
 | [Xenos](https://github.com/raphaelradna/xenos) | [aap-juce-xenos](https://github.com/atsushieno/aap-juce-xenos) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-xenos status](https://github.com/atsushieno/aap-juce-xenos/actions/workflows/actions.yml/badge.svg) |
 | [DDSP-VST](https://github.com/magenta/ddsp-vst) | [aap-juce-ddsp](https://github.com/atsushieno/aap-juce-ddsp) | 0.7.7 | 0.4.7 | CMake | ![aap-juce-ddsp status](https://github.com/atsushieno/aap-juce-ddsp/actions/workflows/actions.yml/badge.svg) |
-| [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.7.7 | 0.4.7 | CMake | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
+| [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Effect Plugins
 
