@@ -20,7 +20,7 @@
 | [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
 | [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
 | [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
-| [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.7.7 | 0.4.7 | Projucer | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg) |
+| [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.8.0 | 0.5.0 | Projucer | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg) |
 | [andes](https://github.com/artfwo/andes) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
