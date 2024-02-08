@@ -15,7 +15,7 @@
 
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
-| [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.7.8 | 0.4.8 | Projucer | ![aap-juce-obxd status](https://github.com/atsushieno/aap-juce-obxd/actions/workflows/actions.yml/badge.svg) |
+| [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.8.0 | 0.5.0 | Projucer | ![aap-juce-obxd status](https://github.com/atsushieno/aap-juce-obxd/actions/workflows/actions.yml/badge.svg) Presets are not loaded (as it depends on user local files) |
 | [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
 | [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
 | [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
