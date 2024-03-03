@@ -299,6 +299,8 @@ If we decided to let each AAP plugin to return metadata by code, it would have b
 
 And interestingly XML is the only format Android system allows to return the metadata content. We cannot choose JSON etc. for that reason. The acceptable content size seems to keep shrinking, so at some stage we might have to remove some parts from `aap_metadata.xml` (e.g. `<parameters>` are already optional and can be dynamically populated in code), but the basic policy to provide metadata with XML won't change.
 
+A followup: Android 31 had introduced `<resource>` alongside `<meta-data>` in `<service>` declaration. Our `minSdk` is 29 (and 30 if you expect in-plugin-process GUI), so we keep using XML. Adopting JSON is not good enough to drop API Level < 31.
+
 ### What is SurfaceControlViewHost and how does that matter on GUI support?
 
 [`SurfaceControlViewHost`](https://developer.android.com/reference/android/view/SurfaceControlViewHost) is a (somewhat) new API in Android 11 that lets an application to serve its own UI hosted by another application. It makes use of `SurfaceView` at "client" side whose content can be transmitted via Binder connection. For more details, [this blog post](https://commonsware.com/blog/2020/03/27/peek-surfacecontrolviewhost-android-r.html) would help you understand it well. 
