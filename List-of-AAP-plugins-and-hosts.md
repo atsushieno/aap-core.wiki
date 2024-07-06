@@ -52,8 +52,6 @@
 
 ## Miscellaneous Plugins
 
-## LV2 Plugins
-
 | Original | Port | AAP version | build system | Notes |
 |-|-|-|-|-|
 | [aap-airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.9.0 | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
