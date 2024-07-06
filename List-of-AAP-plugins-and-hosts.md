@@ -50,3 +50,11 @@
 | AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
 | [Helio Workstation](https://github.com/helio-fm/helio-workstation) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.8.0 | 0.5.0 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo) |
 
+## Miscellaneous Plugins
+
+## LV2 Plugins
+
+| Original | Port | AAP version | build system | Notes |
+|-|-|-|-|-|
+| [aap-airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.9.0 | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
+
