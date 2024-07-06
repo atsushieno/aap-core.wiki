@@ -19,7 +19,7 @@
 | [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
 | [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.9.0 | 0.6.0 | CMake | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
 | [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.9.0 | 0.6.0 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
-| [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
+| [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.9.0 | 0.6.0 | CMake | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
 | [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.8.0 | 0.5.0 | Projucer | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg) |
 | [andes](https://github.com/artfwo/andes) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
@@ -27,7 +27,7 @@
 | [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-os251 status](https://github.com/atsushieno/aap-juce-os251/actions/workflows/actions.yml/badge.svg) <br /> actually CMake w/ additional steps / UI is broken since 0.4.6 |
 | [Xenos](https://github.com/raphaelradna/xenos) | [aap-juce-xenos](https://github.com/atsushieno/aap-juce-xenos) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-xenos status](https://github.com/atsushieno/aap-juce-xenos/actions/workflows/actions.yml/badge.svg) |
 | [DDSP-VST](https://github.com/magenta/ddsp-vst) | [aap-juce-ddsp](https://github.com/atsushieno/aap-juce-ddsp) | 0.7.7 | 0.4.7 | CMake | ![aap-juce-ddsp status](https://github.com/atsushieno/aap-juce-ddsp/actions/workflows/actions.yml/badge.svg) |
-| [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
+| [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.9.0 | 0.6.0 | CMake | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
 | [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Effect Plugins
