@@ -4,7 +4,6 @@
 |-|-|-|-|-|-|
 | [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.9.1 | 0.4.1 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
 | [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.9.1 | 0.4.1 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
-| [Fluidsynth](https://github.com/FluidSynth/fluidsynth) | [aap-lv2-fluidsynth](https://github.com/atsushieno/aap-lv2-fluidsynth) | 0.7.7 | 0.2.7 | CMake/cerbero | ![aap-lv2-fluidsynth status](https://github.com/atsushieno/aap-lv2-fluidsynth/actions/workflows/actions.yml/badge.svg) <br />build takes long time / fixed soundfont |
 | [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.9.1 | 0.4.1 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> fixed sfz file |
 | [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.9.1 | 0.4.1 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
 | [Guitarix](https://github.com/brummer10/guitarix) | [aap-lv2-guitarix](https://github.com/atsushieno/aap-lv2-guitarix) | 0.8.0 | 0.3.0 | Cmake/cerbero | ![aap-lv2-guitarix status](https://github.com/atsushieno/aap-lv2-guitarix/actions/workflows/actions.yml/badge.svg) |
@@ -22,9 +21,6 @@
 | [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
 | [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
 | [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.9.1 | 0.6.1 | Projucer | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg) |
-| [andes](https://github.com/artfwo/andes) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
-| [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
-| [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | 0.3.0 | Projucer | |
 | [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-os251 status](https://github.com/atsushieno/aap-juce-os251/actions/workflows/actions.yml/badge.svg) |
 | [Xenos](https://github.com/raphaelradna/xenos) | [aap-juce-xenos](https://github.com/atsushieno/aap-juce-xenos) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-xenos status](https://github.com/atsushieno/aap-juce-xenos/actions/workflows/actions.yml/badge.svg) |
 | [DDSP-VST](https://github.com/magenta/ddsp-vst) | [aap-juce-ddsp](https://github.com/atsushieno/aap-juce-ddsp) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-ddsp status](https://github.com/atsushieno/aap-juce-ddsp/actions/workflows/actions.yml/badge.svg) |
@@ -57,3 +53,11 @@
 |-|-|-|-|-|
 | [airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.9.1 | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
 
+## Deprecated
+
+| Original | Port | AAP version | build system | Notes |
+|-|-|-|-|-|
+| [Fluidsynth](https://github.com/FluidSynth/fluidsynth) | [aap-lv2-fluidsynth](https://github.com/atsushieno/aap-lv2-fluidsynth) | 0.7.7 | CMake/cerbero | build takes long time / fixed soundfont |
+| [andes](https://github.com/artfwo/andes) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
+| [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
+| [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
