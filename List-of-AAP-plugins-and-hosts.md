@@ -15,7 +15,6 @@
 | Original | Port | AAP version | AAP-JUCE version | build system | Notes |
 |-|-|-|-|-|-|
 | [OB-X-AE](https://github.com/atsushieno/OB-X-AE) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-ob-x-ae) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-ob-x-ae status](https://github.com/atsushieno/aap-juce-ob-x-ae/actions/workflows/actions.yml/badge.svg) Presets are not loaded (as it depends on user local files) |
-| [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.8.0 | 0.5.0 | Projucer | ![aap-juce-obxd status](https://github.com/atsushieno/aap-juce-obxd/actions/workflows/actions.yml/badge.svg) Presets are not loaded (as it depends on user local files) |
 | [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
 | [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
 | [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg) |
@@ -61,3 +60,4 @@
 | [andes](https://github.com/artfwo/andes) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
 | [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
 | [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
+| [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.8.0 | Projucer | see OB-X-AE instead |
