@@ -24,7 +24,7 @@ On desktop PC world, there are some popular audio plugin formats:
 - CLAP by Bitwig
 - Some community driven plugin formats like LV2 (popular on Linux) and WebAudioModules (Web)
 
-AAP is the only audio plugin format on Android (I'd say). The reason why Android does not have any audio plugin format is that those traditional ones (VST2/3, AUv2, LV2, CLAP, ...) are designed to work only on desktop OSes (we mention more about it at [the "Rationale"](#rationale) section). Apple's AUv3 is the only exception; it is designed to work on iOS. AAP stands at similar position to AUv3.
+AAP is the only audio plugin format on Android as of 202x (I'd say). The reason why Android does not have any audio plugin format is that those traditional ones (VST2/3, AUv2, LV2, CLAP, ...) are designed to work only on desktop OSes (we mention more about it at [the "Rationale"](#rationale) section). Apple's AUv3 is the only exception; it is designed to work on iOS. AAP stands at similar position to AUv3.
 
 (There used to be a similar project to AAP called [AudioRoute](https://audioroute.ntrack.com/), and it has a supported DAW called n-Track Studio. But the development activity [on GitHub](https://github.com/AudioRoute/AudioRoute-SDK) has been stopped since 2021.)
 
@@ -32,13 +32,13 @@ AAP is the only audio plugin format on Android (I'd say). The reason why Android
 
 There is no audio plugin format that can be used on Android. That means, all instrument plugins and effect plugins on Android are specific to certain DAWs. We want to change that, and have Android as a viable platform for audio and music creatives.
 
-AAP does not aim to just be a plugin format in-theory, but with the actual **plugins ecosystem** to use, to avoid typical "chicken and egg" problem on a plugin format. If your DAW or other audio app supports AAP, there will be already 20+ plugin apps with >100 plugins that are ported from cross-platform audio plugins written in JUCE or LV2.
+AAP does not aim to just be a plugin format in-theory, but with the actual **plugins ecosystem** to use, to avoid typical "chicken and egg" problem on a plugin format. If your DAW or other audio app supports AAP, there will be already 30-ish plugin apps (as of 2025) with >500 plugins (or >100 plugins if we exclude [aap-airwindows](https://github.com/atsushieno/aap-airwindows)) that are ported from cross-platform audio plugins written in JUCE or LV2.
 
 ### What can we do with AAP right now?
 
-AAP is still under heavy development, and also lacks viable products as an audio plugin format. However, things are partially working.
+AAP is still under development, and also lacks viable products as an audio plugin format i.e. stable DAWs. However, things are partially working.
 
-Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, Fluidsynth, OB-Xd, Dexed, ADLplug, Odin2, Vitaloid (my Android port of Vital OSS) etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken.)
+Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, OB-Xd, Dexed, ADLplug, Odin2, Surge-XT, Vitaloid (my Android port of Vital OSS) etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken as it treats MIDI outputs as MIDI inputs.)
 
 ## Community
 
@@ -56,7 +56,7 @@ However there are handful of people who told @atsushieno that they are intereste
 
 One of my dream is to have [generative music platform](https://atsushieno.github.io/2021/12/15/augene-ng-5.html), where audio plugins work on any environment and platform. Audio plugins are essential to music authoring. Missing audio plugin format on Android is definitely no-go.
 
-I should be making money and make AAP ecosystem sustainable, but so far everything is under development and the ecosystem is not at very usable state.
+I should be making money and make AAP ecosystem sustainable, but so far everything is under development and the ecosystem is not known to be usable state. It might be for some use cases.
 
 
 ## AAP Availability
@@ -71,7 +71,7 @@ Note that ports do not mean they are usable on all features the original project
 
 It is not practically usable, but you can experience my AAP integration to [Helio Workstation](https://helio.fm/), a JUCE-based DAW: [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio)
 
-[Tracktion Engine](https://github.com/Tracktion/tracktion_engine/) is also known to build on Android, so there are more potential.
+[Tracktion Engine](https://github.com/Tracktion/tracktion_engine/) is also known to build on Android, so there are more potential. TE itself is quite laggy on Android though.
 
 ### Are AAP audio plugins and DAWs available on Google Play?
 
@@ -110,7 +110,7 @@ There could be better isolation and we continuously explore that.
 
 ### Is AAP a JUCE application?
 
-Sometimes people guess it is (as we mention JUCE a lot). **No**. we support JUCE apps (by providing custom audio plugin format implementation for `juce_audio_plugin_client` as well as plugin wrapper implementation for `juce_audio_processors`), but AAP itself is not a JUCE application. AAP must be available under the MIT license so it will not be a JUCE application (unless their licensing model changes).
+Sometimes people guess it is (as we mention JUCE a lot). **No**. we support JUCE apps _to some extent_ (by providing custom audio plugin format implementation for `juce_audio_plugin_client` as well as plugin wrapper implementation for `juce_audio_processors`), but AAP itself is not a JUCE application. AAP must be available under the MIT license so it will not be a JUCE application (unless their licensing model changes).
 
 Having said that, AAP had started as an experimental JUCE project and it owes a lot of API design from it.
 
@@ -118,7 +118,7 @@ Our JUCE support is split into separate GitHub repository called [`aap-juce`](ht
 
 ### Doesn't JUCE itself support Android?
 
-JUCE supports Android in general. And it would support any audio plugin format that exists. There is no such a format on Android yet, thus there is no plugin support. Note that JUCE itself is not an audio plugin format.
+JUCE supports Android in general. And it might support any audio plugin format if that existed. There is no such a format on Android yet, thus there is no plugin support. Note that JUCE itself is not an audio plugin format.
 
 A JUCE audio plugin application could be built as a Standalone module, and we make use of it on Android.
 
@@ -130,7 +130,7 @@ When we want to "port" some existing audio plugin to another plugin format, we u
 
 ### Why AAP-LV2 does not support hosting?
 
-We just haven't investigated it. That means, we are not sure how much we could offer for LV2 hosting that wraps AAP, and gain any benefit. We are not aware of any DAW that supports LV2 *and* runs on Android (unlike JUCE apps like Helio Workstation). It does not seem easy to port plugin hosts like [Carla](https://github.com/falkTX/Carla) to Android; @atsushieno had a quick look and quickly gave up.
+We just haven't investigated it. That means, we are not sure how much we could offer for LV2 hosting that wraps AAP, and gain any benefit. We are not aware of any DAW that supports LV2 *and* runs on Android (unlike JUCE apps like Helio Sequencer). It does not seem easy to port plugin hosts like [Carla](https://github.com/falkTX/Carla) to Android; @atsushieno had a quick look and quickly gave up.
 
 ### aap-juce brings in more problems than aap-lv2. But starting JUCE 7.0, LV2 is supported. Can't we just unify everything into aap-lv2?
 
@@ -158,7 +158,7 @@ AAP intends to offer audio bus configuration extension, but so far it is not imp
 
 Yes, probably more than what you expect - AAP deals with MIDI events in MIDI 2.0 UMPs.
 
-MIDI 1.0 stream could be translated to UMPs according to MIDI 2.0 UMP specification. You can use [atsushieno/cmidi2](https://github.com/atsushieno/cmidi2) library that supports UMP-MIDI1 bytestream translation. JUCE also provides UMP translators.
+MIDI 1.0 stream could be translated to UMPs according to MIDI 2.0 UMP specification. You can use [atsushieno/cmidi2](https://github.com/atsushieno/cmidi2) library that supports UMP-MIDI1 bytestream translation. JUCE also provides UMP translators (note that they pull in and out the feature from the public API - it is not public as of writing this).
 
 ### Do you mean, AAP "maps" and consumes MIDI events for its own? Should we worry about some messages swallowed by AAP?
 
@@ -168,7 +168,7 @@ UMP is *the* event message structure. Parameter changes are sent as Universal Sy
 
 ### Does AAP support realtime audio processing?
 
-The answer is going to be complicated but in short: **not now**. Because it is impossible. See [Technical Details](#technical-details) section on why.
+The answer is going to be complicated but in short: **not now**. Because it is impossible due to platform limitation. See [Technical Details](#technical-details) section on why.
 
 Having said that, AAP is designed to be really close to realtime safe.
 
@@ -190,6 +190,8 @@ There should be many things we could learn from AudioUnit V3 on iOS, not from th
 Sadly the answer is NO. JUCE GUI is usually implemented using `juce_gui_basics` module, and its Android support works like that (1) it always works as `JuceActivity`, and (2) the only Activity that JUCE application runs is `JuceActivity` even if you specify otherwise on `AndroidManifest.xml` (JUCE initializer invalidates the main launcher activity and switch the current activity to its own).
 
 To make JUCE GUI working, we will have to make a lot of changes to JUCE, which will result in some fork that is hard to maintain. It is still an option, considering that we were planning to use [juce_emscripten](https://github.com/Dreamtonics/juce_emscripten) for Web UI integration, but @atsushieno will not have engineering resource enough to work on it.
+
+It should also be noted that starting JUCE8 they support WebView UI, but its integration to DSP is done per plugin, so unlike LV2 UI feature we have no idea on which part of GUI code triggers the input to DSP. So it is likely supported only via WebView as the native widget (rather than HTML content) in their manner.
 
 ## Rationale
 
@@ -231,7 +233,8 @@ But that doesn't matter. What is the most important in our perspective is to sho
 
 Crappy implementation internals can be changed at any time while the iron is hot. Designing portable plugin ecosystem takes another significant steps. The AAP fundamentals have been reflecting the porting experiences.
 
-and lastly, @atsushieno has some updates on this: at v0.7.6 it had become way more stable than before.
+and lastly, @atsushieno has some updates on this: at v0.7.6 it had become way more stable than before. v0.9.3 adds foreground service support, which brings in higher priority onto those plugins in use.
+
 
 ## Technical details
 
