@@ -15,8 +15,8 @@
 | process audio inputs | o | o | o |
 | process MIDI 1.0 inputs | o | only ControlPorts | o |
 | process MIDI 1.0 outputs | o | - | o |
-| process MIDI 2.0 inputs | o | o (translates to 1.0) | o (translates to 1.0) |
-| process MIDI 2.0 inputs | o | o (translates to 1.0) | o (translates to 1.0) |
+| process MIDI 2.0 inputs | o (UMP is native) | o (translates to 1.0) | o (translates to 1.0) |
+| process MIDI 2.0 inputs | o (UMP is native) | o (translates to 1.0) | o (translates to 1.0) |
 
 ## Extension features
 
@@ -27,12 +27,12 @@
 | float parameters | o | o | o |
 | non-float parameters | - | - | - |
 | audio port config | - | - | - |
-| UI controller protocol | work just started | (up to core) | (up to core) |
+| UI controller protocol | o | (up to core) | (up to core) |
 | in-plugin-process UI | o (custom View, Android11+) | LV2UI does not support Android (LV2 issue) | juce_gui_basics only works as Activity (JUCE issue) |
-| cross-process UI | only basic MIDI (1.0/2.0) sender works | (ditto) | (ditto) |
+| cross-process UI | UMP sender works | (ditto) | (ditto) |
 | logging | (low quality) | (up to core) | (up to core) |
 | tracing | o | o | o |
-| offline rendering | - (it's just a flag, right?) | - | - |
+| offline rendering | - (it's up to host app) | - | - |
 | processing tail | - | - | - |
 | transport control | send UMP Flex Data (Tempo/TimeSig etc.) maybe? | - | - |
 
