@@ -25,6 +25,7 @@
 | [DDSP-VST](https://github.com/magenta/ddsp-vst) | [aap-juce-ddsp](https://github.com/atsushieno/aap-juce-ddsp) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-ddsp status](https://github.com/atsushieno/aap-juce-ddsp/actions/workflows/actions.yml/badge.svg) |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
 | [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.9.4+ | 0.6.4+ | JUCE | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
+| [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2/) | [aap-juce-vaporizer2](https://github.com/atsushieno/aap-juce-vaporizer2) | 0.9.4+ | 0.6.4+ | JUCE | ![aap-juce-vaporizer2 status](https://github.com/atsushieno/aap-juce-vaporizer2/actions/workflows/actions.yml/badge.svg)<br />UI immediately crashes |
 
 ## JUCE Effect Plugins
 
