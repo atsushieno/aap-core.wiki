@@ -24,7 +24,7 @@
 | [Xenos](https://github.com/raphaelradna/xenos) | [aap-juce-xenos](https://github.com/atsushieno/aap-juce-xenos) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-xenos status](https://github.com/atsushieno/aap-juce-xenos/actions/workflows/actions.yml/badge.svg) |
 | [DDSP-VST](https://github.com/magenta/ddsp-vst) | [aap-juce-ddsp](https://github.com/atsushieno/aap-juce-ddsp) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-ddsp status](https://github.com/atsushieno/aap-juce-ddsp/actions/workflows/actions.yml/badge.svg) |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
-| [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.9.4 | 0.6.4 | N/A | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
+| [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.9.4+ | 0.6.4+ | JUCE | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Effect Plugins
 
