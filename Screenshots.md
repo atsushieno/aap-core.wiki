@@ -15,3 +15,11 @@ aap-juce-vaporizer2
 aap-juce-audible-planets
 
 <img src="https://github.com/user-attachments/assets/77ec882d-a44e-43f0-aa79-5af22673bb2f" />
+
+aap-juce-surge
+
+<img src="https://github.com/user-attachments/assets/6411c1e7-77fd-4c98-9b0c-a2c4b54dd550" />
+
+aap-juce-adlplug-ae
+
+<img src="https://github.com/user-attachments/assets/95f75202-9a34-4a9a-93c7-b227ec04b0ed" />
