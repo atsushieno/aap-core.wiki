@@ -29,15 +29,14 @@
 
 ## JUCE Effect Plugins
 
-| Original | Port | AAP version | AAP-JUCE version | build system | Notes |
+| Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
-| [witte/Eq](https://github.com/witte/Eq) | [aap-juce-witte-eq](https://github.com/atsushieno/aap-juce-witte-eq) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-witte-eq status](https://github.com/atsushieno/aap-juce-witte-eq/actions/workflows/actions.yml/badge.svg) |
-| [ChowPhaser](https://github.com/jatinchowdhury18/ChowPhaser/) | [aap-juce-chow-phaser](https://github.com/atsushieno/aap-juce-chow-phaser) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-chow-phaser status](https://github.com/atsushieno/aap-juce-chow-phaser/actions/workflows/actions.yml/badge.svg) |
-| [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg) |
-| [SimpleReverb](https://github.com/szkkng/SimpleReverb) | [aap-juce-simple-reverb](https://github.com/atsushieno/aap-juce-simple-reverb) | 0.8.0 | 0.5.0 | CMake | ![aap-juce-simple-reverb status](https://github.com/atsushieno/aap-juce-simple-reverb/actions/workflows/actions.yml/badge.svg) |
-| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
-| [PeakEater](https://github.com/vvvar/PeakEater) | [aap-juce-peak-eater](https://github.com/atsushieno/aap-juce-peak-eater) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-peak-eater status](https://github.com/atsushieno/aap-juce-peak-eater/actions/workflows/actions.yml/badge.svg) |
-| [SEELE](https://github.com/SimonZimmer/SEELE) | [aap-juce-seele](https://github.com/atsushieno/aap-juce-seele) | 0.7.6 | 0.4.6 | CMake | ![aap-juce-seele status](https://github.com/atsushieno/aap-juce-seele/actions/workflows/actions.yml/badge.svg) |
+| [witte/Eq](https://github.com/witte/Eq) | [aap-juce-witte-eq](https://github.com/atsushieno/aap-juce-witte-eq) | 0.7.6 | 0.4.6 | N/A | ![aap-juce-witte-eq status](https://github.com/atsushieno/aap-juce-witte-eq/actions/workflows/actions.yml/badge.svg) |
+| [ChowPhaser](https://github.com/jatinchowdhury18/ChowPhaser/) | [aap-juce-chow-phaser](https://github.com/atsushieno/aap-juce-chow-phaser) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-chow-phaser status](https://github.com/atsushieno/aap-juce-chow-phaser/actions/workflows/actions.yml/badge.svg) |
+| [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg) |
+| [SimpleReverb](https://github.com/szkkng/SimpleReverb) | [aap-juce-simple-reverb](https://github.com/atsushieno/aap-juce-simple-reverb) | 0.8.0 | 0.5.0 | N/A | ![aap-juce-simple-reverb status](https://github.com/atsushieno/aap-juce-simple-reverb/actions/workflows/actions.yml/badge.svg) |
+| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.9.4+ | 0.6.4+ | JUCE | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
+| [PeakEater](https://github.com/vvvar/PeakEater) | [aap-juce-peak-eater](https://github.com/atsushieno/aap-juce-peak-eater) | 0.7.6 | 0.4.6 | N/A | ![aap-juce-peak-eater status](https://github.com/atsushieno/aap-juce-peak-eater/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Hosts
 
@@ -62,3 +61,4 @@
 | [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
 | [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
 | [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.8.0 | Projucer | see OB-X-AE instead |
+| [SEELE](https://github.com/SimonZimmer/SEELE) | [aap-juce-seele](https://github.com/atsushieno/aap-juce-seele) | 0.7.6 | 0.4.6 | N/A | it is a joke plugin |
