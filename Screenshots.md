@@ -1,5 +1,9 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+aap-juce-wavetable
+
+<img src="https://github.com/user-attachments/assets/8f3c34fd-19d9-467a-acdb-eb1b2f8139d7" />
+
 aap-juce-byod
 
 <img src="https://github.com/user-attachments/assets/ee2fa7d2-8f0b-4c40-b735-c0a99e4a5e54" />
