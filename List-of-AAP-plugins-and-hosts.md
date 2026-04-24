@@ -14,6 +14,7 @@
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
+| [FigBug/Wavetable](https://github.com/FigBug/Wavetable) | [aap-juce-wavetable](https://github.com/atsushieno/aap-juce-wavetable) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-wavetable status](https://github.com/atsushieno/aap-juce-wavetable/actions/workflows/actions.yml/badge.svg) |
 | [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
 | [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2/) | [aap-juce-vaporizer2](https://github.com/atsushieno/aap-juce-vaporizer2) | 0.9.4+ | 0.6.4+ | JUCE | ![aap-juce-vaporizer2 status](https://github.com/atsushieno/aap-juce-vaporizer2/actions/workflows/actions.yml/badge.svg) |
 | [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
