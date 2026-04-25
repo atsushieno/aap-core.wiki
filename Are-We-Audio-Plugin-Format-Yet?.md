@@ -22,12 +22,13 @@
 
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
-| state | o | it should work | it should work |
+| state | o | it should work | ~it should work~ needs revamp |
 | presets | o | o (almost) | o |
 | float parameters | o | o | o |
 | non-float parameters | - | - | - |
+| out parameter transmits | needs revamp | (ditto) | (ditto) |
 | audio port config | - | - | - |
-| UI controller protocol | o | (up to core) | (up to core) |
+| UI controller protocol | o | (up to core) | works in general |
 | in-plugin-process UI | o (custom View, Android11+) | LV2UI does not support Android (LV2 issue) | some JUCE UI works (with handful of JUCE tweaks and app tweaks) |
 | cross-process UI | UMP sender works | (ditto) | (ditto) |
 | logging | (low quality) | (up to core) | (up to core) |
