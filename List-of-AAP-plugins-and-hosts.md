@@ -62,4 +62,4 @@
 | [SARAH](https://github.com/getdunne/SARAH) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
 | [Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) | [aap-juce-ports](https://github.com/atsushieno/aap-juce-ports) | 0.6.20 | Projucer | the entire ports repo is outdated |
 | [OB-Xd](https://github.com/reales/OB-Xd) | [aap-juce-obxd](https://github.com/atsushieno/aap-juce-obxd) | 0.8.0 | Projucer | see OB-X-AE instead |
-| [SEELE](https://github.com/SimonZimmer/SEELE) | [aap-juce-seele](https://github.com/atsushieno/aap-juce-seele) | 0.7.6 | 0.4.6 | N/A | it is a joke plugin |
+| [SEELE](https://github.com/SimonZimmer/SEELE) | [aap-juce-seele](https://github.com/atsushieno/aap-juce-seele) | 0.7.6 | 0.4.6 | it is a joke plugin |
