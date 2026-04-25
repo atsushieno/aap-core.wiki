@@ -65,7 +65,7 @@ I should be making money and make AAP ecosystem sustainable, but so far everythi
 
 [There are many](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts) !
 
-Note that ports do not mean they are usable on all features the original projects (LV2 or JUCE) offer (most notably, there is no GUI ports in AAP context, while those JUCE standalone apps run their UI: `juce_gui_basics` does not implement Android UI embedding).
+Note that ports do not mean they are usable on all features the original projects (LV2 or JUCE) offer. We had been unable to deal with JUCE plugin UIs until v0.10.0 (because `juce_gui_basics` does not implement Android UI embedding) - we basically apply some patches to JUCE to get them working.
 
 ### Are there available DAWs that support AAP?
 
@@ -187,11 +187,15 @@ There should be many things we could learn from AudioUnit V3 on iOS, not from th
 
 ### Looks like there are many JUCE plugin ports to AAP. Can we use their GUI on AAP as the "native UI" ?
 
-Sadly the answer is NO. JUCE GUI is usually implemented using `juce_gui_basics` module, and its Android support works like that (1) it always works as `JuceActivity`, and (2) the only Activity that JUCE application runs is `JuceActivity` even if you specify otherwise on `AndroidManifest.xml` (JUCE initializer invalidates the main launcher activity and switch the current activity to its own).
+It had long been impossible until AAP v0.10.0 and aap-juce v0.7.0, but since these versions there are handful of JUCE GUI ports working.
 
-To make JUCE GUI working, we will have to make a lot of changes to JUCE, which will result in some fork that is hard to maintain. It is still an option, considering that we were planning to use [juce_emscripten](https://github.com/Dreamtonics/juce_emscripten) for Web UI integration, but @atsushieno will not have engineering resource enough to work on it.
+In the official JUCE version, their GUI is usually implemented using `juce_gui_basics` module (or `juce_opengl` module or likewise), and its Android support works like that (1) it always works as `JuceActivity`, and (2) the only Activity that JUCE application runs is `JuceActivity` even if you specify otherwise on `AndroidManifest.xml` (JUCE initializer invalidates the main launcher activity and switch the current activity to its own).
 
-It should also be noted that starting JUCE8 they support WebView UI, but its integration to DSP is done per plugin, so unlike LV2 UI feature we have no idea on which part of GUI code triggers the input to DSP. So it is likely supported only via WebView as the native widget (rather than HTML content) in their manner.
+To make JUCE GUI working, we had to make a handful of changes to JUCE, which fortunately did not result in some hard fork to maintain. We apply a few patches and we got them working, in general.
+
+Note that there are many JUCE GUI components that causes troubles *as a plugin UI*: Android plugins run the GUI implementation code in its own process, and if some GUI component (including the ones within `juce_gui_basics`) tries to `addToDesktop()`, they either cause UI freezes or UI crashes. AAP-JUCE plugin UIs must be attached to the desktop via `SurfaceControlViewHost`, not to the JUCE application's global desktop handle.
+
+It should also be noted that starting JUCE8 they support WebView UI, but its integration to DSP is done per plugin, so unlike LV2 UI feature we have no idea on which part of GUI code triggers the input to DSP. So it is likely supported only via WebView as the *native* widget (rather than HTML content) in their manner.
 
 ## Rationale
 
@@ -238,7 +242,7 @@ and lastly, @atsushieno has some updates on this: at v0.7.6 it had become way mo
 
 ## Technical details
 
-### What do you mean by process isolation, and how does it relate to AAP?
+### What do you mean by process isolation, and how is it related to AAP?
 
 One of the latest trends on certain operating systems (like Android, iOS, or macOS), often along with the application markets, is that each application is "contained" and has explicitly limited access to the computer resources. They cannot infect on the platform e.g. they have no access to system file resources or files on other apps' space, or they cannot dynamically load (`dlopen()`, `LoadLibrary()`) other app's native executable code.
 
@@ -276,7 +280,7 @@ We could discuss with Google to open some opportunity to it. But we would need m
 
 ### Why does AAP choose MIDI 2.0 as the event protocol?
 
-One of the implicit principles in AAP is "whenever a standard exists and is useful, prefer using it". MIDI 1.0 was too rough for modern audio plugin processing, but MIDI 2.0 UMP (Universal MIDI Packet) is fairly good. Many UMP message comes with 32-bit data, namely in Control Changes, Registered and Assignable Controllers (RPNs and NRPNs in MIDI 1.0), key pressures (both channel and poly), and Pitch Bend. Ultimately we use System Exclusive messages for controlling parameters, but being capable of processing UMPs directly, we would not even need MIDI mappings that each DAW somehow manages (sometimes even plugin format involves; CLAP).
+One of the implicit principles in AAP is "whenever a standard exists and is useful, prefer using it". MIDI 1.0 was too rough for modern audio plugin processing, but MIDI 2.0 UMP (Universal MIDI Packet) is fairly good. Many UMP messages come with 32-bit data, namely in Control Changes, Registered and Assignable Controllers (RPNs and NRPNs in MIDI 1.0), key pressures (both channel and poly), and Pitch Bend (both channel and per-note). Ultimately we use System Exclusive messages for controlling parameters, but being capable of processing UMPs directly, we would not even need MIDI mappings that each DAW somehow manages (sometimes even plugin format involves; CLAP).
 
 ### What is AAPXS, and why do we need them?
 
