@@ -14,11 +14,11 @@
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
-| [FigBug/Wavetable](https://github.com/FigBug/Wavetable) | [aap-juce-wavetable](https://github.com/atsushieno/aap-juce-wavetable) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-wavetable status](https://github.com/atsushieno/aap-juce-wavetable/actions/workflows/actions.yml/badge.svg) |
-| [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
+| [FigBug/Wavetable](https://github.com/FigBug/Wavetable) | [aap-juce-wavetable](https://github.com/atsushieno/aap-juce-wavetable) | 0.11.0 | 0.8.0 | JUCE | ![aap-juce-wavetable status](https://github.com/atsushieno/aap-juce-wavetable/actions/workflows/actions.yml/badge.svg) |
+| [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.11.0 | 0.8.0 | JUCE | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
 | [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2/) | [aap-juce-vaporizer2](https://github.com/atsushieno/aap-juce-vaporizer2) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-vaporizer2 status](https://github.com/atsushieno/aap-juce-vaporizer2/actions/workflows/actions.yml/badge.svg) |
-| [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
-| [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
+| [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.11.0 | 0.8.0 | JUCE | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
+| [OPNplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.11.0 | 0.8.0 | JUCE | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) <br /> haven't worked on ADLplug yet |
 | [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
 | [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
 | [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.10.0 | 0.7.0 | JUCE* | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg)<br />Projucer<br />Not trivially updatable (original unmaintained)<br />GUI offsets |
@@ -32,7 +32,7 @@
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
-| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
+| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.11.0 | 0.8.0 | JUCE | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
 | [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.10.0 | 0.7.0 | JUCE | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg) |
 | [witte/Eq](https://github.com/witte/Eq) | [aap-juce-witte-eq](https://github.com/atsushieno/aap-juce-witte-eq) | 0.7.6 | 0.4.6 | N/A | ![aap-juce-witte-eq status](https://github.com/atsushieno/aap-juce-witte-eq/actions/workflows/actions.yml/badge.svg) |
 | [ChowPhaser](https://github.com/jatinchowdhury18/ChowPhaser/) | [aap-juce-chow-phaser](https://github.com/atsushieno/aap-juce-chow-phaser) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-chow-phaser status](https://github.com/atsushieno/aap-juce-chow-phaser/actions/workflows/actions.yml/badge.svg) |
