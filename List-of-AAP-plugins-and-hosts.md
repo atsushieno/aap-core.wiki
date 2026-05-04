@@ -2,8 +2,8 @@
 
 | Original | Port | AAP version | AAP-LV2 version | build system | Notes |
 |-|-|-|-|-|-|
-| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.10.0 | 0.5.0 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
-| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.10.0 | 0.5.0 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
+| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.11.0 | 0.6.0 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
+| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.11.0 | 0.6.0 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
 | [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.10.0 | 0.5.0 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> fixed sfz file<br />Not trivially updatable (original unmaintained) |
 | [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.10.0 | 0.5.0 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
 | [Guitarix](https://github.com/brummer10/guitarix) | [aap-lv2-guitarix](https://github.com/atsushieno/aap-lv2-guitarix) | 0.8.0 | 0.3.0 | Cmake/cerbero | ![aap-lv2-guitarix status](https://github.com/atsushieno/aap-lv2-guitarix/actions/workflows/actions.yml/badge.svg) |
