@@ -1,3 +1,5 @@
+Note that the latest aap-core queries AAP "V4" plugin services, which are used only in the *upcoming* aap-core 0.11.0 (and aap-lv2 0.6.0). Older plugins are found only with older aap-core.
+
 ## LV2 Plugins
 
 | Original | Port | AAP version | AAP-LV2 version | build system | Notes |
