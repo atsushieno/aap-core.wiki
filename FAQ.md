@@ -38,7 +38,7 @@ AAP does not aim to just be a plugin format in-theory, but with the actual **plu
 
 AAP is still under development, and also lacks viable products as an audio plugin format i.e. stable DAWs. However, things are partially working.
 
-Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, OB-Xd, Dexed, ADLplug, Odin2, Surge-XT, Vitaloid (my Android port of Vital OSS) etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken as it treats MIDI outputs as MIDI inputs.)
+Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, OB-Xd, Dexed, ADLplug, Odin2, Surge-XT, FigBug/Wavetable etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken as it treats MIDI outputs as MIDI inputs.)
 
 ## Community
 
@@ -69,9 +69,12 @@ Note that ports do not mean they are usable on all features the original project
 
 ### Are there available DAWs that support AAP?
 
-It is not practically usable, but you can experience my AAP integration to [Helio Workstation](https://helio.fm/), a JUCE-based DAW: [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio)
+It is not practically usable, but there are some stuff:
 
-[Tracktion Engine](https://github.com/Tracktion/tracktion_engine/) is also known to build on Android, so there are more potential. TE itself is quite laggy on Android though.
+- [atsushieno/uapmd](https://github.com/atsushieno/uapmd) is the latest development effort to build a cross-platform desktop/mobile/web audio plugin host/sequencer library and application that supports AAP natively.
+- you can experience my AAP integration to [Helio Sequencer](https://helio.fm/), a JUCE-based DAW: [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio)
+
+[Tracktion Engine](https://github.com/Tracktion/tracktion_engine/) is also known to build on Android, so there are more potential. I don't really try a lot, but [a port of their DemoRunner](https://github.com/atsushieno/aap-juce-tracktion-demo-runner) might be usable.
 
 ### Are AAP audio plugins and DAWs available on Google Play?
 
@@ -83,9 +86,11 @@ We have a dedicated installer application for AAP: [AAP APK Installer](https://g
 
 It downloads those plugin APKs from either a GitHub release or a build artifact. It is developed as an OSS, and the build artifacts are available on GitHub Actions. Everything is automated and safe as much as you can read the source code. See the GitHub repo for details.
 
+Similarly, you can use [Obtainium](https://obtainium.imranr.dev/) which is built upon very similar philosophy but way more generic. It is release-builds-only, and quickly reaches rate limit though (as of May 2026).
+
 ### Can't those audio plugins distributed in a single application?
 
-Technically we can, but that would not meet the ideal state of the plugin ecosystem: everyone can publish their plugin or DAW by themselves, not dominated by us. It is just like AUv3 plugins on iOS App Store (or Mac App Store).
+Technically we can, but that would not meet the ideal state of the plugin ecosystem: everyone can publish their plugin or DAW by themselves, not dominated by us. AAP is more like AUv3 plugins on iOS App Store (or Mac App Store).
 
 
 ## Characteristics
@@ -110,7 +115,7 @@ There could be better isolation and we continuously explore that.
 
 ### Is AAP a JUCE application?
 
-Sometimes people guess it is (as we mention JUCE a lot). **No**. we support JUCE apps _to some extent_ (by providing custom audio plugin format implementation for `juce_audio_plugin_client` as well as plugin wrapper implementation for `juce_audio_processors`), but AAP itself is not a JUCE application. AAP must be available under the MIT license so it will not be a JUCE application (unless their licensing model changes).
+Sometimes people guess it is (as we mention JUCE a lot). **No**. we support JUCE apps _to some extent_ (by providing custom audio plugin format implementation for `juce_audio_plugin_client` as well as plugin wrapper implementation for `juce_audio_processors`), but AAP itself is not a JUCE application. AAP must be available under the MIT license so it will not be a JUCE application (unless their licensing model changes like vst3sdk did).
 
 Having said that, AAP had started as an experimental JUCE project and it owes a lot of API design from it.
 
@@ -195,13 +200,19 @@ To make JUCE GUI working, we had to make a handful of changes to JUCE, which for
 
 Note that there are many JUCE GUI components that causes troubles *as a plugin UI*: Android plugins run the GUI implementation code in its own process, and if some GUI component (including the ones within `juce_gui_basics`) tries to `addToDesktop()`, they either cause UI freezes or UI crashes. AAP-JUCE plugin UIs must be attached to the desktop via `SurfaceControlViewHost`, not to the JUCE application's global desktop handle.
 
-It should also be noted that starting JUCE8 they support WebView UI, but its integration to DSP is done per plugin, so unlike LV2 UI feature we have no idea on which part of GUI code triggers the input to DSP. So it is likely supported only via WebView as the *native* widget (rather than HTML content) in their manner.
+### Does AAP support Web UI?
+
+"WebView support" on audio plugins can mean a couple of things. I will split this into a few elements:
+
+- AAP supports Web UI, alongside "native" UI. You can indicate a web resource package (zip) as its Web UI. AAP plugin hosts that support Web UI are supposed to prepare their own WebView, load the UI resources provided by the plugin as per AAP's protocol, and interact with the host using our JS API.
+- Plugin SDKs such as JUCE8 offers WebView support, which runs WebView natively as the plugin UI. As long as they support WebView on Android, we show it just as a native UI. Whether their WebView works as plugin or not depends on each implementation. That's not a matter of AAP.
+
 
 ## Rationale
 
 ### Why do we have to work with another audio plugin format? There are already too many!
 
-People are tempted to discuss like that. But none of those who state like that actually provides solution for mobile and web platforms. How can VST3, LV2, CLAP work on Android as is? You cannot load plugin's dynamic library in the host process as it is prohibited. Then your only solution with those existing formats is to publish both plugins and DAWs within one single application. It is as if only Steinberg shipped ALL audio plugins under the name of Cubasis. No one would be able to ship their plugin without approval from Steinberg. That's not a diverse ecosystem.
+[People are tempted to discuss like that](https://xkcd.com/927/). But none of those who state like that actually provides solution for mobile and web platforms. How can VST3, LV2, CLAP work on Android as is? You cannot load plugin's dynamic library in the host process as it is prohibited. Then your only solution with those existing formats is to publish both plugins and DAWs within one single application. It is as if only Steinberg shipped ALL audio plugins under the name of Cubasis. No one would be able to ship their plugin without approval from Steinberg. That's not a diverse ecosystem.
 
 Apple came up with their complete answer: AUv3. It is a different plugin format than AUv2. They are incompatible. AUv3 is not a privileged solution on iOS - except for GUI overlay etc. It has to deal with isolated processes from the ground, at the cost from isolated processes. People often find it awkward, but that had to be done. It's like we cannot go back to HTTP without S. AAP is at a similar position.
 
