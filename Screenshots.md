@@ -1,6 +1,6 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
-aap-juce-ysfx
+aap-juce-ysfx (kinda misleading sshot though; NOTT is an FX)
 
 <img src="https://github.com/user-attachments/assets/790b60ef-d8d8-4b73-be5e-97fa2fa554a6" />
 
