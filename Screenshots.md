@@ -1,5 +1,9 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+aap-juce-ysfx
+
+<img src="https://github.com/user-attachments/assets/790b60ef-d8d8-4b73-be5e-97fa2fa554a6" />
+
 aap-juce-ob-xf
 
 <img src="https://github.com/user-attachments/assets/3f8f5f6e-4171-465a-9262-aa942f88991e" />
