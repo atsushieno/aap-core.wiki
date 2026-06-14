@@ -220,8 +220,8 @@ To build AAP hosts, there are currently 4 options:
 
 - adopt AAP API directly: not recommended as the API itself is still not stable 
 - use aap-juce: there is not a lot of experiments with it (there are aap-juce-plugin-host-cmake, aap-juce-simple-host, and aap-juce-helio, but none of them are heavily used)
-- use atsushieno/uapmd: cross-platform API that works on desktop, mobile and web. Also uapmd-app is most frequently tested with AAP, but not like a popular API.
-- use atsushieno/aap-clap-hosting-helper: you can build CLAP host and make slight changes where you deal with plugin factories. It is highly untested AI-slop though. Also you expect a lot of Android-specific issues that you have to resolve by yourself.
+- use [atsushieno/uapmd](https://github.com/atsushieno/uapmd): cross-platform API that works on desktop, mobile and web. Also uapmd-app is most frequently tested with AAP, but not like a popular API.
+- use [atsushieno/aap-clap-hosting-helper](https://github.com/atsushieno/aap-clap-hosting-helper): you can build CLAP host and make slight changes where you deal with plugin factories. It is highly untested AI-slop though. Also you expect a lot of Android-specific issues that you have to resolve by yourself.
 
 
 ## Rationale
