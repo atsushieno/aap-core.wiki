@@ -40,17 +40,11 @@ AAP is still under development, and also lacks viable products as an audio plugi
 
 Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, OB-Xd, Dexed, ADLplug, Odin2, Surge-XT, FigBug/Wavetable etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken as it treats MIDI outputs as MIDI inputs.)
 
-## Community
+### Where are AAP developer community people around?
 
-### Who are using AAP right now?
+There is nothing like community Discord server. @atsushieno is the only developer so far. The GitHub repositories are the official places that handles bug reports (issues), development (pull requests), and discussions. We always welcome contribution, helps and joining development.
 
-There is no one I believe. Note that AAP is not practically usable yet.
-
-### Where are AAP community people around?
-
-Expecting community while there is no user...? Well, there could be developer community. Though again, no there isn't yet. @atsushieno is the only developer so far. The GitHub repositories are the official places that handles bug reports (issues), development (pull requests), and discussions. We always welcome contribution, helps and joining development.
-
-However there are handful of people who told @atsushieno that they are interested in AAP. @atsushieno is around some audio dev. community and would answer to questions there too. See [the user profile](https://github.com/atsushieno/) to find those.
+However there are handful of people who told @atsushieno that they are interested in AAP. @atsushieno is around some audio dev. community and would answer to questions there too. See [the user profile](https://github.com/atsushieno/) to find those. The closest community would be Andoid Audio Dev Discord.
 
 ### Why are you working on it? Are you making money?
 
@@ -61,11 +55,11 @@ I should be making money and make AAP ecosystem sustainable, but so far everythi
 
 ## AAP Availability
 
-### are there available audio plugins that support AAP?
+### are there already AAP plugins?
 
 [There are many](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts) !
 
-Note that ports do not mean they are usable on all features the original projects (LV2 or JUCE) offer. We had been unable to deal with JUCE plugin UIs until v0.10.0 (because `juce_gui_basics` does not implement Android UI embedding) - we basically apply some patches to JUCE to get them working.
+Note that ports do not mean they are usable on all features the original projects (LV2 or JUCE) offer. We had been unable to deal with JUCE plugin UIs until v0.10.0 (because `juce_gui_basics` does not implement Android UI embedding) - we basically apply some patches to JUCE to get them working. I try not to make too many changes to make the entire ecosystem maintainable.
 
 ### Are there available DAWs that support AAP?
 
@@ -92,6 +86,8 @@ Similarly, you can use [Obtainium](https://obtainium.imranr.dev/) which is built
 
 Technically we can, but that would not meet the ideal state of the plugin ecosystem: everyone can publish their plugin or DAW by themselves, not dominated by us. AAP is more like AUv3 plugins on iOS App Store (or Mac App Store).
 
+For internal plugins, you can define and implement any plugin format you want that can work in-process and realtime-safe.
+
 
 ## Characteristics
 
@@ -99,7 +95,7 @@ Technically we can, but that would not meet the ideal state of the plugin ecosys
 
 The entire AAP ecosystem is not a single application, but a bunch of applications.
 
-One or more AAP plugins can be packaged and distributed as an application (apk/aab). For example, [AAP MDA-LV2](https://github.com/atsushieno/aap-lv2-mda) is distributed as an apk and contains 35-ish plugins.
+One or more AAP plugins can be packaged and distributed as an application (apk/aab). For example, [AAP MDA-LV2](https://github.com/atsushieno/aap-lv2-mda) is distributed as an apk and contains 30+ plugins.
 
 ### Isn't AAP just a specification i.e. an API definition?  Why does AAP have to be offered as the implementation?
 
@@ -111,11 +107,11 @@ We offer `androidaudioplugin.aar` that contains the `AudioPluginService` class a
 
 The plugin hosts (DAWs) have to function as Service clients. In theory they could be implemented totally independent of `androidaudioplugin.aar`, but both are bundled in this single aar so far.
 
-There could be better isolation and we continuously explore that.
+There could be better isolation and we continuously explore that, but not a priority so far.
 
 ### Is AAP a JUCE application?
 
-Sometimes people guess it is (as we mention JUCE a lot). **No**. we support JUCE apps _to some extent_ (by providing custom audio plugin format implementation for `juce_audio_plugin_client` as well as plugin wrapper implementation for `juce_audio_processors`), but AAP itself is not a JUCE application. AAP must be available under the MIT license so it will not be a JUCE application (unless their licensing model changes like vst3sdk did).
+Sometimes people guess it is (as we mention JUCE a lot). **No**. we support JUCE apps _to some extent_ (as hosting format implementation for `juce_audio_plugin_client` as well as plugin wrapper implementation for `juce_audio_processors`), but AAP itself is not a JUCE application. AAP must be available under the MIT license so it will not be a JUCE application (unless their licensing model changes like vst3sdk did).
 
 Having said that, AAP had started as an experimental JUCE project and it owes a lot of API design from it.
 
@@ -137,7 +133,7 @@ When we want to "port" some existing audio plugin to another plugin format, we u
 
 We just haven't investigated it. That means, we are not sure how much we could offer for LV2 hosting that wraps AAP, and gain any benefit. We are not aware of any DAW that supports LV2 *and* runs on Android (unlike JUCE apps like Helio Sequencer). It does not seem easy to port plugin hosts like [Carla](https://github.com/falkTX/Carla) to Android; @atsushieno had a quick look and quickly gave up.
 
-### aap-juce brings in more problems than aap-lv2. But starting JUCE 7.0, LV2 is supported. Can't we just unify everything into aap-lv2?
+### Starting JUCE 7.0, LV2 is supported. Can't we just unify everything into aap-lv2?
 
 The answer is NO - aap-lv2 is more or less a wrapper solution that makes use of LV2 SDK (serd/sord/lilv) and the actual plugin implementation may bring in their own problems and limitations. JUCE brings in the same problems and limitations that aap-juce addresses (or tries to address). In the end, "aap-lv2 for JUCE" will result in what current aap-juce looks like.
 
@@ -161,9 +157,14 @@ AAP intends to offer audio bus configuration extension, but so far it is not imp
 
 ### Does AAP support MIDI events?
 
-Yes, probably more than what you expect - AAP deals with MIDI events in MIDI 2.0 UMPs.
+Yes, probably more than what you expect:
+
+- AAP deals with MIDI events in MIDI 2.0 UMPs.
+- AAP exposes parameters for Assignable Controllers and presets for Program Changes, and they are described in MIDI-CI AllCtrlList and ProgramList standard properties.
 
 MIDI 1.0 stream could be translated to UMPs according to MIDI 2.0 UMP specification. You can use [atsushieno/cmidi2](https://github.com/atsushieno/cmidi2) library that supports UMP-MIDI1 bytestream translation. JUCE also provides UMP translators (note that they pull in and out the feature from the public API - it is not public as of writing this).
+
+For MIDI-CI, we integrate [atsushieno/midicci](https://github.com/atsushieno/midicci/).
 
 ### Do you mean, AAP "maps" and consumes MIDI events for its own? Should we worry about some messages swallowed by AAP?
 
@@ -207,6 +208,21 @@ Note that there are many JUCE GUI components that causes troubles *as a plugin U
 - AAP supports Web UI, alongside "native" UI. You can indicate a web resource package (zip) as its Web UI. AAP plugin hosts that support Web UI are supposed to prepare their own WebView, load the UI resources provided by the plugin as per AAP's protocol, and interact with the host using our JS API.
 - Plugin SDKs such as JUCE8 offers WebView support, which runs WebView natively as the plugin UI. As long as they support WebView on Android, we show it just as a native UI. Whether their WebView works as plugin or not depends on each implementation. That's not a matter of AAP.
 
+### How can we adopt AAP?
+
+To build AAP plugins, there are currently 3 options:
+
+- adopt AAP API directly: not recommended as the API itself is still not stable
+- build LV2 plugin and use aap-lv2 to adopt it. Though you will have to figure out how to integrate GUI by yourself.
+- build JUCE plugin and use aap-juce to adopt it. Fully featured, but it is tricky.
+
+To build AAP hosts, there are currently 4 options:
+
+- adopt AAP API directly: not recommended as the API itself is still not stable 
+- use aap-juce: there is not a lot of experiments with it (there are aap-juce-plugin-host-cmake, aap-juce-simple-host, and aap-juce-helio, but none of them are heavily used)
+- use atsushieno/uapmd: cross-platform API that works on desktop, mobile and web. Also uapmd-app is most frequently tested with AAP, but not like a popular API.
+- use atsushieno/aap-clap-hosting-helper: you can build CLAP host and make slight changes where you deal with plugin factories. It is highly untested AI-slop though. Also you expect a lot of Android-specific issues that you have to resolve by yourself.
+
 
 ## Rationale
 
@@ -218,7 +234,7 @@ Apple came up with their complete answer: AUv3. It is a different plugin format 
 
 IPCs bring in different design considerations compared to mere function calls/callbacks. For example, CLAP "threadpool" extension assumes that calling back and forth between host and client within realtime processing costs almost nothing. But think about the cost of those roundtrip calls on mobile platforms - they cost a lot. Basically AAP considers there should be only one IPC call for each audio processing call (details mentioned later).
 
-Likewise, WebAudioModules would never happened if any of the existing plugin formats worked.
+Likewise, WebAudioModules would never happened if any of the existing plugin formats worked. WebCLAP is not CLAP in that there are many changes required.
 
 In practice, when people say "we should not invent another audio plugin format", there would be three kinds of people. Here are the answers to each:
 
@@ -239,16 +255,6 @@ Because they are "the top two". As far as I have searched around GitHub reposito
 There are much less audio plugin projects that are implemented in direct VST3 API. So as CLAP. While there are many people who find that CLAP is a future, they do not really implement CLAP plugins in CLAP API. (Their community has been actively trying to make it realize with clap-wrappers.)
 
 Having said that, we are still seeking for CLAP integration on occasion, for host developers' sake. CLAP is one of the best suited plugin solutions for embedding to host apps.
-
-### I figured that everything is so hacky. I don't think it is a good approach. Why don't you build a solid foundation first?
-
-@atsushieno did not start the project as a perfect C/C++ audio developer and did not know much about modern C++. Probably still not. It should also be noted that it was not started with any solid plan. It was a hobby [bonsai](https://en.wikipedia.org/wiki/Bonsai) project which grew randomly.
-
-But that doesn't matter. What is the most important in our perspective is to show a blueprint of the entire plugin ecosystem that looks feasible, which is **a grand ecosystem** with a lot of plugins. Those plugins were ported to explore many different porting setup (JUCE plugins are quite diverse; they use either CMake or Projucer. Plugin can be an effect or an instrument. JUCE version difference matters) which helped designing the entire ecosystem.
-
-Crappy implementation internals can be changed at any time while the iron is hot. Designing portable plugin ecosystem takes another significant steps. The AAP fundamentals have been reflecting the porting experiences.
-
-and lastly, @atsushieno has some updates on this: at v0.7.6 it had become way more stable than before. v0.9.3 adds foreground service support, which brings in higher priority onto those plugins in use.
 
 
 ## Technical details
@@ -293,6 +299,8 @@ We could discuss with Google to open some opportunity to it. But we would need m
 
 One of the implicit principles in AAP is "whenever a standard exists and is useful, prefer using it". MIDI 1.0 was too rough for modern audio plugin processing, but MIDI 2.0 UMP (Universal MIDI Packet) is fairly good. Many UMP messages come with 32-bit data, namely in Control Changes, Registered and Assignable Controllers (RPNs and NRPNs in MIDI 1.0), key pressures (both channel and poly), and Pitch Bend (both channel and per-note). Ultimately we use System Exclusive messages for controlling parameters, but being capable of processing UMPs directly, we would not even need MIDI mappings that each DAW somehow manages (sometimes even plugin format involves; CLAP).
 
+Having said that, I still find Assignable Controllers do not perfectly meet plugin parameters requirement in that the maximum number of parameter ID is limited *only* to 14-bits. Some desktop plugin parameters go beyond that.
+
 ### What is AAPXS, and why do we need them?
 
 AAPXS stands for "AAP eXtension Service". Unlike typical desktop audio plugin formats, we have to deal with some sort of mediator between host and plugin. `AudioPluginService` is one part of it.
@@ -307,7 +315,7 @@ AAPXS involves some implementation code, unlike extension API in other plugin fo
 
 It feels like we are inventing another wheel for serialization format in AAPXS. It is true in a sense, but since it is not that complicated, it should not be of a lot of problem. It is rather problematic to incorporate protocol buffer library into `libandroidaudioplugin.so`.
 
-AIDL is good for protocols where all plugins and hosts implement everything, or it is okay if we can implement different Services for each AIDL. Apparently the latter is not true for AAP - there should not be too many IPC connections. If we define all extensibility in AIDL, that would mean every DAW and plugin needs to update the implementation whenever a new extension API appears (and not all extensions are "official"). They would work without missing service methods support, but the AIDL will be kept updated frequently and it will mess implementing service or your binder proxy.
+AIDL is good for protocols where all plugins and hosts implement everything, or it is okay if we can implement different Services for each AIDL. Apparently the latter is not true for AAP - there should not be too many IPC connections. If we define all extensibility in AIDL, that would mean every DAW and plugin needs to update the implementation whenever a new extension API appears (and not all extensions are "official"). They would work without missing service methods support, but the AIDL will be kept updated frequently and it will mess implementing service or your binder proxy. And most importantly, it will break the ABI.
 
 ### Why do we have to export plugin metadata as in XML? Couldn't you choose better data format like JSON?
 
