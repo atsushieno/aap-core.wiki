@@ -22,18 +22,18 @@
 
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
-| state | o | it should work | ~it should work~ needs revamp |
-| presets | o | o (almost) | o |
+| state | o | o | o |
+| presets | o | o | o |
 | float parameters | o | o | o |
 | non-float parameters | - | - | - |
 | out parameter transmits | o | (ditto) | (ditto) |
 | audio port config | - | - | - |
 | UI controller protocol | o | (up to core) | works in general |
-| in-plugin-process UI | o (custom View, Android11+) | LV2UI does not support Android (LV2 issue) | some JUCE UI works (with handful of JUCE tweaks and app tweaks) |
+| in-plugin-process UI | o (custom View, Android11+) | LV2UI does not support Android (LV2 issue) | works in general, with handful of JUCE tweaks and app tweaks |
 | cross-process UI | UMP sender works | (ditto) | (ditto) |
 | logging | (low quality) | (up to core) | (up to core) |
 | tracing | o | o | o |
-| offline rendering | - (it's up to host app) | - | - |
+| offline rendering | - (it's up to host app) | (ditto) | (ditto) |
 | processing tail | - | - | - |
 | transport control | send UMP Flex Data (Tempo/TimeSig etc.) maybe? | - | - |
 
@@ -50,4 +50,4 @@
 | Feature | API/Core | LV2 | JUCE | UAPMD |
 |-|-|-|-|-|
 | plugin | o | o | o | host only |
-| host | no stable API yet | any portable host to mobile? | hosting API exists, [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) (awkward), [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) (normative) | no stable API yet, but common to desktop/iOS/Web. |
+| host | no stable API yet | lilv builds. / any portable host to mobile? | hosting API exists, [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) (awkward), [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) (normative) | no stable API yet, but common to desktop/iOS/Web. |
