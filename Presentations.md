@@ -1,3 +1,7 @@
+### Android and Audio Plugins: State of Union @ ADC Japan 2026
+
+https://speakerdeck.com/atsushieno/android-and-audio-plugins-state-of-union (video recording TBA)
+
 ### Android Audio: Beyond Winning On It @ DroidKaigi 2025 (en) 
 
 https://2025.droidkaigi.jp/en/timetable/941476/
