@@ -2,6 +2,8 @@
 
 https://speakerdeck.com/atsushieno/android-and-audio-plugins-state-of-union (video recording TBA)
 
+There is complementary privately-recorded version for the same slides: https://www.youtube.com/watch?v=fV35uhh58YY&t=6s
+
 ### Android Audio: Beyond Winning On It @ DroidKaigi 2025 (en) 
 
 https://2025.droidkaigi.jp/en/timetable/941476/
