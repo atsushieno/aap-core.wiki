@@ -42,10 +42,11 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 | [SimpleReverb](https://github.com/szkkng/SimpleReverb) | [aap-juce-simple-reverb](https://github.com/atsushieno/aap-juce-simple-reverb) | 0.8.0 | 0.5.0 | N/A | ![aap-juce-simple-reverb status](https://github.com/atsushieno/aap-juce-simple-reverb/actions/workflows/actions.yml/badge.svg) |
 | [PeakEater](https://github.com/vvvar/PeakEater) | [aap-juce-peak-eater](https://github.com/atsushieno/aap-juce-peak-eater) | 0.7.6 | 0.4.6 | N/A | ![aap-juce-peak-eater status](https://github.com/atsushieno/aap-juce-peak-eater/actions/workflows/actions.yml/badge.svg) |
 
-## JUCE Hosts
+## Host Apps
 
-| Original | Port | AAP version | AAP-JUCE version | build system | Notes |
+| Original | Port | AAP version | AAP-JUCE version (if used) | build system | Notes |
 |-|-|-|-|-|-|
+| [UAPMD](https://github.com/atsushieno/uapmd) | | 0.11.0 |  | CMake | |
 | AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.11.0 | 0.8.0 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
 | [Helio Sequencer](https://github.com/helio-fm/helio-sequencer) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.11.0 | 0.8.0 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo)<br />the latest build seems to freeze at startup |
 | [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host-cmake](https://github.com/atsushieno/aap-juce-plugin-host-cmake) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-plugin-host-cmake status](https://github.com/atsushieno/aap-juce-plugin-host-cmake/actions/workflows/actions.yml/badge.svg) |
