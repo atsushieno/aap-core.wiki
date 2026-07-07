@@ -149,6 +149,10 @@ AAP as an audio plugin format does *not* depend on Oboe. It is quite common to a
 
 AAP default plugin manager (`androidaudioplugin-manager.aar`) and MidiDeviceService (`androidaudioplugin-midi-device-service.aar`) are different. For instance, the latter works as a MIDI output device, which generates audio outputs. Thus we make full use of Oboe there.
 
+### Couldn't AAP be written in Rust or similar safe languages?
+
+I (@atsushieno) dare to stick to C++ because Android NDK does not support Rust: https://github.com/android/ndk/issues/1742
+
 ## Features
 
 ### Does AAP support complicated audio buses other than stereo and mono?
