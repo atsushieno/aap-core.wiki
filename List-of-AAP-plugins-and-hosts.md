@@ -35,6 +35,7 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
+| [ÆLAPSE](https://github.com/smiarx/aelapse) | [aap-juce-aelapse](https://github.com/atsushieno/aap-juce-aelapse) | v0.11.1 | 0.8.1+ | JUCE | ![aap-juce-aelapse status](https://github.com/atsushieno/aap-juce-aelapse/actions/workflows/actions.yml/badge.svg) |
 | [ZLEqualizer](https://github.com/ZL-Audio/ZLEqualizer) | [aap-juce-zlequalizer](https://github.com/atsushieno/aap-juce-zlequalizer) | 0.11.1 | 0.8.1 | JUCE | ![aap-juce-zlequalizer status](https://github.com/atsushieno/aap-juce-zlequalizer/actions/workflows/actions.yml/badge.svg) |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.11.1 | 0.8.1 | JUCE | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
 | [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.11.1 | 0.8.1 | JUCE* | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg)<br />GUI offsets (JUCE6) |
