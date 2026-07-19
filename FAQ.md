@@ -72,21 +72,29 @@ It is not practically usable, but there are some stuff:
 
 ### Are AAP audio plugins and DAWs available on Google Play?
 
-Not yet. I don't plan to publish useless apps in general and collect a lot of 1-star reviews.
+Starting AAP 0.11.1, we started publishing some plugins as "AAP 1.0 Preview". It is released at @atsushieno's personal account: https://play.google.com/store/apps/developer?id=atsushieno
 
-### If they are not available on Google Play, how can I try out AAP?
+### For those apps that are unavailable on Google Play, how can I try out AAP?
 
-We have a dedicated installer application for AAP: [AAP APK Installer](https://github.com/atsushieno/android-ci-package-installer)
+We have a dedicated installer application for AAP: [AAP APK Installer](https://github.com/atsushieno/android-ci-package-installer), or use [Obtainium](https://obtainium.imranr.dev/).
 
-It downloads those plugin APKs from either a GitHub release or a build artifact. It is developed as an OSS, and the build artifacts are available on GitHub Actions. Everything is automated and safe as much as you can read the source code. See the GitHub repo for details.
+They both download those plugin APKs from either a GitHub release. AAP installer can also download GitHub Actions build artifacts. The AAP installer is developed as an OSS, and the build artifacts are available on GitHub Actions. Everything is automated and safe as much as you can read the source code. See the GitHub repo for details.
 
-Similarly, you can use [Obtainium](https://obtainium.imranr.dev/) which is built upon very similar philosophy but way more generic. It is release-builds-only, and quickly reaches rate limit though (as of May 2026).
+Obtainium is built upon very similar philosophy but way more generic. Obtainium gives you more pleasant UX but you have to first query our projects around. Also it is release-builds-only, and may quickly reach rate limit though (as long as @atsushieno tried in May 2026).
 
 ### Can't those audio plugins distributed in a single application?
 
 Technically we can, but that would not meet the ideal state of the plugin ecosystem: everyone can publish their plugin or DAW by themselves, not dominated by us. AAP is more like AUv3 plugins on iOS App Store (or Mac App Store).
 
 For internal plugins, you can define and implement any plugin format you want that can work in-process and realtime-safe.
+
+### Why don't you port {whatever name inserted} to AAP?
+
+In principle: we are not free development resource, and things we can work on are limited. @atsushieno already owns the AAP foundation itself, UAPMD as the cross-platform host+sequencer foundation and PoC app, [ktmidi](https://github.com/atsushieno/ktmidi/) for MIDI 1.0/2.0 foundation for Kotlin Multiplatform, and still not making money. It is not already sustainable.
+
+AAP is an open plugin format. Anyone can work on their own plugin (or plugin ports). You can ask any coding AI agents to follow what the existing plugins do and build your own.
+
+We will drive the set of maintained plugins along with our directions. You can shoot your requests but do not expect that to be accepted. It is a time-consuming work and always comes at cost.
 
 
 ## Characteristics
