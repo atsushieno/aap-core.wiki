@@ -226,7 +226,7 @@ To build AAP plugins, there are currently 3 options:
 
 - adopt AAP API directly: not recommended as the API itself is still not stable
 - build LV2 plugin and use aap-lv2 to adopt it. Though you will have to figure out how to integrate GUI by yourself.
-- build JUCE plugin and use aap-juce to adopt it. Fully featured, but it is tricky.
+- build JUCE plugin and use aap-juce to adopt it. Almost fully featured (platform limitation), but it is tricky.
 
 To build AAP hosts, there are currently 4 options:
 
@@ -344,3 +344,9 @@ A followup: Android 31 had introduced `<resource>` alongside `<meta-data>` in `<
 [`SurfaceControlViewHost`](https://developer.android.com/reference/android/view/SurfaceControlViewHost) is a (somewhat) new API in Android 11 that lets an application to serve its own UI hosted by another application. It makes use of `SurfaceView` at "client" side whose content can be transmitted via Binder connection. For more details, [this blog post](https://commonsware.com/blog/2020/03/27/peek-surfacecontrolviewhost-android-r.html) would help you understand it well. 
 
 Before we adopt this SurfaceControlViewHost, we implemented GUI based on SystemAlertWindow. But it is not a recommended practice and involves users' special permissions (like IME applications or Facebook Messenger chat head).
+
+### Is there any limitation on the native GUI support?
+
+The most notable thing is that it cannot support IME. Note that this means there will be NO text input suppport in ANY language, not just CJKV.
+
+There can be other limitations, but we need more feedbacks from users and plugin developers.
