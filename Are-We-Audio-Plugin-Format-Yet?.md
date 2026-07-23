@@ -13,8 +13,8 @@
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
 | process audio inputs | o | o | o |
-| process MIDI 1.0 inputs | o | only ControlPorts | o |
-| process MIDI 1.0 outputs | o | - | o |
+| process MIDI 1.0 inputs | o | o (ControlPort and Atom) | o |
+| process MIDI 1.0 outputs | o | o (ditto) | o |
 | process MIDI 2.0 inputs | o (UMP is native) | o (translates to 1.0) | o (translates to 1.0) |
 | process MIDI 2.0 inputs | o (UMP is native) | o (translates to 1.0) | o (translates to 1.0) |
 
