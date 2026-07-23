@@ -1,5 +1,9 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+aap-clap-hosting-helper has a test host for dogfooding our CLAP "plugin" implementation.
+
+<img src="https://github.com/user-attachments/assets/419e68d4-7878-4e4a-bb56-c6660e1da828" />
+
 aap-juce-zlequalizer (manually shrinked the UI)
 
 <img src="https://github.com/user-attachments/assets/bb52bc6a-9e67-4d4e-978e-a38e18b27c30" />
