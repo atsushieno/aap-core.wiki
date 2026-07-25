@@ -4,7 +4,7 @@ Welcome to the Audio Plugins For Android wiki!
 
 [List of AAP Plugins and Hosts](List-of-AAP-plugins-and-hosts)
 
-[Presentations](Presentations)
+[Presentations about AAP](Presentations-about-AAP)
 
 [Screenshots](Screenshots)
 
