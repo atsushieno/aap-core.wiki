@@ -1,5 +1,13 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+aap-juce-altar (an effect plugin for guitar etc. that supports NAM)
+
+<img src="https://github.com/user-attachments/assets/c7a6b278-0336-41fa-919c-4667c7678135" />
+
+aap-juce-aelapse
+
+<img src="https://github.com/user-attachments/assets/485ecd47-e7b6-4554-af62-1d8eb447414b" />
+
 aap-clap-hosting-helper has a test host for dogfooding our CLAP "plugin" implementation.
 
 <img src="https://github.com/user-attachments/assets/419e68d4-7878-4e4a-bb56-c6660e1da828" />
