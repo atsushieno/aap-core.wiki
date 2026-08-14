@@ -235,6 +235,13 @@ To build AAP hosts, there are currently 4 options:
 - use [atsushieno/uapmd](https://github.com/atsushieno/uapmd): cross-platform API that works on desktop, mobile and web. Also uapmd-app is most frequently tested with AAP, but not like a popular API.
 - use [atsushieno/aap-clap-hosting-helper](https://github.com/atsushieno/aap-clap-hosting-helper): you can build CLAP host and make slight changes where you deal with plugin factories. It is highly untested AI-slop though. Also you expect a lot of Android-specific issues that you have to resolve by yourself.
 
+### Will there be support for AudioUnit V3 compatibility?
+
+There is no point of supporting that for reasons:
+
+- AUv3 is platform "native" format that totally depends on iOS platform API. AAP is the counterpart of that i.e. it is a Android "native" API (just not "platform" API).
+- Your plugin is not just about DSP but also GUI. Your CocoaUI never runs on Android. Expecting that to work is technically nonsense.
+- Your AUv3 can be built upon cross-platform technology like JUCE. Then aap-juce is clearly the shortest path.
 
 ## Rationale
 
