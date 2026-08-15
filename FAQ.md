@@ -42,9 +42,9 @@ Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP i
 
 ### Where are AAP developer community people around?
 
-There is nothing like community Discord server. @atsushieno is the only developer so far. The GitHub repositories are the official places that handles bug reports (issues), development (pull requests), and discussions. We always welcome contribution, helps and joining development.
+The closest community would be `#aap` channel on Andoid Audio Dev Discord. See [the user profile](https://github.com/atsushieno/) to find those. @atsushieno is also around TAP (theaudioprogrammer) Discord too.
 
-However there are handful of people who told @atsushieno that they are interested in AAP. @atsushieno is around some audio dev. community and would answer to questions there too. See [the user profile](https://github.com/atsushieno/) to find those. The closest community would be Andoid Audio Dev Discord.
+The GitHub repositories are the official places that handles bug reports (issues), development (pull requests), and discussions. We always welcome contributions, helps and joining development.
 
 ### Why are you working on it? Are you making money?
 
