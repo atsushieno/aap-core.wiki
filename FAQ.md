@@ -354,6 +354,6 @@ Before we adopt this SurfaceControlViewHost, we implemented GUI based on SystemA
 
 ### Is there any limitation on the native GUI support?
 
-The most notable thing is that it cannot support IME. Note that this means there will be NO text input suppport in ANY language, not just CJKV. It is kind of technical limitation that even Google Android platform developers cannot handle.
+The most notable thing is that it cannot support IME. Note that this means there will be NO text input support in ANY language, not just CJKV. It is kind of technical limitation that even Google Android platform developers cannot handle.
 
 There can be other limitations, but we need more feedbacks from users and plugin developers.
