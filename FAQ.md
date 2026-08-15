@@ -201,7 +201,7 @@ See [docs/design/GUI.md](https://github.com/atsushieno/aap-core/blob/main/docs/d
 
 Note that usually audio plugin GUIs that were developed for desktop are awful on mobile platforms. You cannot really control those small knobs using fingers (your finger will hide them from your sight) and every control will be coarse. Their UI should be optimal for different form factors.
 
-There should be many things we could learn from AudioUnit V3 on iOS, not from those desktop plugin formats.
+There were many things we could learn from AudioUnit V3 on iOS, not from those desktop plugin formats.
 
 ### Looks like there are many JUCE plugin ports to AAP. Can we use their GUI on AAP as the "native UI" ?
 
@@ -239,7 +239,7 @@ To build AAP hosts, there are currently 4 options:
 
 There is no point of supporting that for reasons:
 
-- AUv3 is platform "native" format that totally depends on iOS platform API. AAP is the counterpart of that i.e. it is a Android "native" API (just not "platform" API).
+- AUv3 is platform "native" format that totally depends on iOS platform API. AAP is the counterpart of that i.e. it is an Android "native" API (just not "platform" API).
 - Your plugin is not just about DSP but also GUI. Your CocoaUI never runs on Android. Expecting that to work is technically nonsense.
 - Your AUv3 can be built upon cross-platform technology like JUCE. Then aap-juce is clearly the shortest path.
 
