@@ -16,6 +16,7 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
+| [vmpc-juce](https://github.com/izzyreal/vmpc-juce) | [aap-juce-vmpc](https://github.com/atsushieno/aap-juce-vmpc) | 0.11.1 | 0.8.1 | JUCE | ![aap-juce-vmpc status](https://github.com/atsushieno/aap-juce-vmpc/actions/workflows/actions.yml/badge.svg) |
 | [ysfx](https://github.com/JoepVanlier/ysfx) | [aap-juce-ysfx](https://github.com/atsushieno/aap-juce-ysfx) | 0.11.1 | 0.8.1 | JUCE | ![aap-juce-ysfx status](https://github.com/atsushieno/aap-juce-ysfx/actions/workflows/actions.yml/badge.svg)<br />Effectively blocked by [issue #130](https://github.com/atsushieno/aap-core/issues/130) |
 | [FigBug/Wavetable](https://github.com/FigBug/Wavetable) | [aap-juce-wavetable](https://github.com/atsushieno/aap-juce-wavetable) | 0.11.1 | 0.8.1 | JUCE | ![aap-juce-wavetable status](https://github.com/atsushieno/aap-juce-wavetable/actions/workflows/actions.yml/badge.svg) |
 | [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.11.1 | 0.8.1 | JUCE | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
