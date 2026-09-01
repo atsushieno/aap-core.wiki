@@ -1,5 +1,9 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+aap-juce-vmpc
+
+<img src="https://github.com/user-attachments/assets/843b47bd-58d6-4b84-8d20-2198eac7767a" />
+
 aap-juce-altar (an effect plugin for guitar etc. that supports NAM)
 
 <img src="https://github.com/user-attachments/assets/c7a6b278-0336-41fa-919c-4667c7678135" />
