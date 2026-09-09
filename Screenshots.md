@@ -1,5 +1,9 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+aap-juce-usf2plugin
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/482e364f-ade8-468a-93e1-1b444d97226b" />
+
 aap-lv2-sfizz with aap-sfz-salamander-drumkit and aap-sfz-vpo3 (now supports external SFZ files and providers)
 
 <img src="https://github.com/user-attachments/assets/db4ba805-e041-40c2-8c4b-4dc49a1989bc" />
