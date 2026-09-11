@@ -2,7 +2,7 @@ AAP itself is not a GUI application, but since we have ported a handful of plugi
 
 [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse/)
 
-<img src="https://github.com/user-attachments/assets/1ebb1215-e619-4eb2-90e5-fcaf8f17da29" />
+<img width="50%" height="50%" src="https://github.com/user-attachments/assets/1ebb1215-e619-4eb2-90e5-fcaf8f17da29" />
 
 aap-juce-usf2plugin
 
