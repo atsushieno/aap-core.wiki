@@ -45,7 +45,6 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 | [UAPMD](https://github.com/atsushieno/uapmd) | - | 0.11.1 | - | CMake | - |
 | AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.11.1 | 0.8.1 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
 | [Helio Sequencer](https://github.com/helio-fm/helio-sequencer) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.11.1 | 0.8.1 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo)<br />the latest build seems to freeze at startup |
-| [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host-cmake](https://github.com/atsushieno/aap-juce-plugin-host-cmake) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-plugin-host-cmake status](https://github.com/atsushieno/aap-juce-plugin-host-cmake/actions/workflows/actions.yml/badge.svg) |
 
 ## Miscellaneous Plugins
 
@@ -57,6 +56,7 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | build system | Notes |
 |-|-|-|-|-|
+| [AudioPluginHost](https://github.com/juce-framework/JUCE) | [aap-juce-plugin-host-cmake](https://github.com/atsushieno/aap-juce-plugin-host-cmake) | 0.9.1 | 0.6.1 | CMake | ![aap-juce-plugin-host-cmake status](https://github.com/atsushieno/aap-juce-plugin-host-cmake/actions/workflows/actions.yml/badge.svg) | not great for mobile UX |
 | [Vital](https://github.com/mtytel/vital/) | [aap-juce-vital](https://github.com/atsushieno/aap-juce-vital) | 0.10.0 | 0.7.0 | JUCE* | ![aap-juce-vital status](https://github.com/atsushieno/aap-juce-vital/actions/workflows/actions.yml/badge.svg)<br />Projucer<br />Not trivially updatable (original unmaintained)<br />GUI offsets (JUCE6) | original not maintained |
 | [Hera](https://github.com/jpcima/Hera) | [aap-juce-hera](https://github.com/atsushieno/aap-juce-hera) | 0.11.0 | 0.8.0 | JUCE* | ![aap-juce-hera status](https://github.com/atsushieno/aap-juce-hera/actions/workflows/actions.yml/badge.svg)<br />Not trivially updatable (original unmaintained)<br />GUI offsets (JUCE6) | original not maintained |
 | [Xenos](https://github.com/raphaelradna/xenos) | [aap-juce-xenos](https://github.com/atsushieno/aap-juce-xenos) | 0.9.1 | 0.6.1 | N/A | ![aap-juce-xenos status](https://github.com/atsushieno/aap-juce-xenos/actions/workflows/actions.yml/badge.svg) |
