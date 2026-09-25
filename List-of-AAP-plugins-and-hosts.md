@@ -3,7 +3,8 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 ## LV2 Plugins
 
 | Original | Port | AAP version | AAP-LV2 version | build system | Notes |
-|-|-|-|-|-|-|
+|-|-|-|-|-|-|bump aap-core, aap-juce, and apply the new ComponentPeerView patch. (Claude)
+
 | [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.11.2 | 0.6.2 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
 | [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.11.2 | 0.6.2 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
 | [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.11.2 | 0.6.2 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> Install aap-sfz-* apks for more SFZ files.<br />Not trivially updatable (original unmaintained) |
@@ -37,9 +38,9 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
-| [Dusk Audio Plugins](https://github.com/dusk-audio/dusk-audio-plugins) | [aap-juce-dusk-audio-plugins](https://github.com/atsushieno/aap-juce-dusk-audio-plugins) | v0.11.2 | 0.8.2 | JUCE | ![aap-juce-dusk-audio-plugins status](https://github.com/atsushieno/aap-juce-dusk-audio-plugins/actions/workflows/actions.yml/badge.svg)<br />It comes with a handful of plugins |
-| [Altar](https://github.com/iamlamprey/altar) | [aap-juce-altar](https://github.com/atsushieno/aap-juce-altar) | v0.11.2 | 0.8.2 | JUCE | ![aap-juce-altar status](https://github.com/atsushieno/aap-juce-altar/actions/workflows/actions.yml/badge.svg) |
-| [ÆLAPSE](https://github.com/smiarx/aelapse) | [aap-juce-aelapse](https://github.com/atsushieno/aap-juce-aelapse) | v0.11.2 | 0.8.2 | JUCE | ![aap-juce-aelapse status](https://github.com/atsushieno/aap-juce-aelapse/actions/workflows/actions.yml/badge.svg) |
+| [Dusk Audio Plugins](https://github.com/dusk-audio/dusk-audio-plugins) | [aap-juce-dusk-audio-plugins](https://github.com/atsushieno/aap-juce-dusk-audio-plugins) | 0.11.2 | 0.8.2 | JUCE | ![aap-juce-dusk-audio-plugins status](https://github.com/atsushieno/aap-juce-dusk-audio-plugins/actions/workflows/actions.yml/badge.svg)<br />It comes with a handful of plugins |
+| [Altar](https://github.com/iamlamprey/altar) | [aap-juce-altar](https://github.com/atsushieno/aap-juce-altar) | 0.11.2 | 0.8.2 | JUCE | ![aap-juce-altar status](https://github.com/atsushieno/aap-juce-altar/actions/workflows/actions.yml/badge.svg) |
+| [ÆLAPSE](https://github.com/smiarx/aelapse) | [aap-juce-aelapse](https://github.com/atsushieno/aap-juce-aelapse) | 0.11.2 | 0.8.2 | JUCE | ![aap-juce-aelapse status](https://github.com/atsushieno/aap-juce-aelapse/actions/workflows/actions.yml/badge.svg) |
 | [ZLEqualizer](https://github.com/ZL-Audio/ZLEqualizer) | [aap-juce-zlequalizer](https://github.com/atsushieno/aap-juce-zlequalizer) | 0.11.2 | 0.8.2 | JUCE | ![aap-juce-zlequalizer status](https://github.com/atsushieno/aap-juce-zlequalizer/actions/workflows/actions.yml/badge.svg) |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.11.2 | 0.8.2 | JUCE | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
 | [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.11.2 | 0.8.2 | JUCE* | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg) |
