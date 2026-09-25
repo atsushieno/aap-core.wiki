@@ -37,6 +37,7 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
+| [Dusk Audio Plugins](https://github.com/dusk-audio/dusk-audio-plugins) | [aap-juce-dusk-audio-plugins](https://github.com/atsushieno/aap-juce-dusk-audio-plugins) | v0.11.1+ | 0.8.1+ | JUCE | ![aap-juce-dusk-audio-plugins status](https://github.com/atsushieno/aap-juce-dusk-audio-plugins/actions/workflows/actions.yml/badge.svg)<br />It comes with a handful of plugins |
 | [Altar](https://github.com/iamlamprey/altar) | [aap-juce-altar](https://github.com/atsushieno/aap-juce-altar) | v0.11.1+ | 0.8.1+ | JUCE | ![aap-juce-altar status](https://github.com/atsushieno/aap-juce-altar/actions/workflows/actions.yml/badge.svg) |
 | [ÆLAPSE](https://github.com/smiarx/aelapse) | [aap-juce-aelapse](https://github.com/atsushieno/aap-juce-aelapse) | v0.11.1 | 0.8.1+ | JUCE | ![aap-juce-aelapse status](https://github.com/atsushieno/aap-juce-aelapse/actions/workflows/actions.yml/badge.svg) |
 | [ZLEqualizer](https://github.com/ZL-Audio/ZLEqualizer) | [aap-juce-zlequalizer](https://github.com/atsushieno/aap-juce-zlequalizer) | 0.11.1 | 0.8.1 | JUCE | ![aap-juce-zlequalizer status](https://github.com/atsushieno/aap-juce-zlequalizer/actions/workflows/actions.yml/badge.svg) |
