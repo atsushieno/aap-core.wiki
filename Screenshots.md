@@ -2,7 +2,7 @@ AAP itself is not a GUI application, but since we have ported a handful of plugi
 
 aap-juce-dusk-audio-plugins TapeMachine + DuskVerb on [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse/)
 
-<img src="https://github.com/user-attachments/assets/ccf4031c-9451-4034-bff7-f323541a8dc6" />
+<img width="50%" height="50%" src="https://github.com/user-attachments/assets/ccf4031c-9451-4034-bff7-f323541a8dc6" />
 
 aap-juce-usf2plugin
 
