@@ -2,7 +2,7 @@ AAP itself is not a GUI application, but since we have ported a handful of plugi
 
 aap-cmajor, which loads Cmajor's Pro54 example patch
 
-<img src="https://github.com/user-attachments/assets/aedbe5cd-daeb-4877-ae0f-cf2aed53d77a" />
+<img src="https://github.com/user-attachments/assets/77559f63-46b5-4b2c-bc28-ea4f1f836bb2" />
 
 aap-juce-dusk-audio-plugins TapeMachine + DuskVerb on [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse/)
 
