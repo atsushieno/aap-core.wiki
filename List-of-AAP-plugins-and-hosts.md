@@ -50,7 +50,8 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | build system | Notes |
 |-|-|-|-|-|
-| [airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.11.1 | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
+| [Cmajor](https://github.com/cmajor-lang/cmajor) | [aap-cmajor](https://github.com/atsushieno/aap-cmajor) | 0.11.2+ | CMake | ![aap-cmajor status](https://github.com/atsushieno/aap-cmajor/actions/workflows/actions.yml/badge.svg) |
+| [airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.11.2+ | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
 
 ## Deprecated
 
