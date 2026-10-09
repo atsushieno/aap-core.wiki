@@ -10,7 +10,7 @@
 
 ## Core features
 
-| Feature | API/Core | LV2 | JUCE |
+| Feature | API/Core | AAP-LV2 | AAP-JUCE |
 |-|-|-|-|
 | process audio inputs | o | o | o |
 | process MIDI 1.0 inputs | o | o (ControlPort and Atom) | o |
@@ -20,14 +20,14 @@
 
 ## Extension features
 
-| Feature | API/Core | LV2 | JUCE |
+| Feature | API/Core | AAP-LV2 | AAP-JUCE |
 |-|-|-|-|
 | state | o | o | o |
 | presets | o | o | o |
 | float parameters | o | o | o |
 | non-float parameters | - | - | - |
 | out parameter transmits | o | (ditto) | (ditto) |
-| audio port config | - | - | - |
+| audio bus config | o | static | o |
 | UI controller protocol | o | (up to core) | works in general |
 | in-plugin-process UI | o (custom View, Android11+) | LV2UI does not support Android (LV2 issue) | works in general, with handful of JUCE tweaks and app tweaks |
 | cross-process UI | UMP sender works | (ditto) | (ditto) |
@@ -42,7 +42,7 @@
 | Feature | API/Core | LV2 | JUCE |
 |-|-|-|-|
 | processes within 1msec. | o | o | o |
-| cross-process latency | - (involves locks) | (up to core) | (up to core) |
+| cross-process latency | - (Binder cannot be RT-safe) | (up to core) | (up to core) |
 | latency reports | - | - | - |
 
 ## Application (seealso [List of AAP plugins and hosts](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts))
