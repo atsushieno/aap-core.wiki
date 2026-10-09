@@ -1,12 +1,11 @@
 ## In short words
 
 - Is it usable on DAWs?
-  - In theory yes. We have [UAPMD](https://github.com/atsushieno/uapmd) and [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) as integration examples.
+  - In theory yes. We have [UAPMD](https://github.com/atsushieno/uapmd) and [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) as integration examples. Also see [greenhouse](https://github.com/meteaurestudios/greenhouse).
 - What can AAP do now?
   - It works as a `MidiDeviceService` and `MidiUmpDeviceService` (depending on client, sometimes it may drop notes).
   - It can take audio and MIDI inputs and generate audio outputs, statically and dynamically.
-    - There might be glitchy noises and latencies, depending on client app and other apps (e.g. when there is running `MidiDeviceService` and `MidiUmpDeviceService` that also occupy AAudio).
-    - They are still crashy.
+    - There might be glitch noises and latencies, depending on client app and other apps (e.g. when there is running `MidiDeviceService` and `MidiUmpDeviceService` that also occupy AAudio).
 
 ## Core features
 
