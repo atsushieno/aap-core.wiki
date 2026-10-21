@@ -42,7 +42,8 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 | Original | Port | AAP version | AAP-JUCE version (if used) | build system | Notes |
 |-|-|-|-|-|-|
 | [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse) | - | 0.11.2+ | - | CMake | - |
-| [UAPMD](https://github.com/atsushieno/uapmd) | - | 0.12.0 | - | CMake | - |
+| [uapmd-kmp](https://github.com/atsushieno/uapmd-kmp) | - | 0.11.2+ | - | CMake | Compose Multiplatform |
+| [UAPMD](https://github.com/atsushieno/uapmd) | - | 0.12.0 | - | CMake | ImGui |
 | AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.12.0 | 0.9.0 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
 | [Helio Sequencer](https://github.com/helio-fm/helio-sequencer) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.11.1 | 0.8.1 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo)<br />the latest build seems to freeze at startup |
 
