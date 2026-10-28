@@ -13,6 +13,7 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
+| [OWMB](https://github.com/samplaman/owmb) | [aap-juce-owmb](https://github.com/atsushieno/aap-juce-owmb) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-owmb status](https://github.com/atsushieno/aap-juce-owmb/actions/workflows/actions.yml/badge.svg) |
 | [USF2Plugin](https://github.com/atsushieno/usf2plugin) | [aap-juce-usf2plugin](https://github.com/atsushieno/aap-juce-usf2plugin) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-usf2plugin status](https://github.com/atsushieno/aap-juce-usf2plugin/actions/workflows/actions.yml/badge.svg) |
 | [vmpc-juce](https://github.com/izzyreal/vmpc-juce) | [aap-juce-vmpc](https://github.com/atsushieno/aap-juce-vmpc) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-vmpc status](https://github.com/atsushieno/aap-juce-vmpc/actions/workflows/actions.yml/badge.svg) |
 | [ysfx](https://github.com/JoepVanlier/ysfx) | [aap-juce-ysfx](https://github.com/atsushieno/aap-juce-ysfx) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-ysfx status](https://github.com/atsushieno/aap-juce-ysfx/actions/workflows/actions.yml/badge.svg)<br />Effectively blocked by [issue #130](https://github.com/atsushieno/aap-core/issues/130) |
