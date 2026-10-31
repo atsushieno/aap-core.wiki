@@ -89,6 +89,16 @@ Technically we can, but that would not meet the ideal state of the plugin ecosys
 
 For internal plugins, you can define and implement any plugin format you want that can work in-process and realtime-safe.
 
+### Why don't you port Vital to AAP?
+
+We [used have one](https://github.com/atsushieno/aap-juce-vital), but there are handful of reasons why it is not maintained:
+
+- Vital is not open source today; the only first version has the published code.
+- Vital is based on a fork of JUCE6 which is too old. If we simply update to the latest JUCE and apply some diffs (to comply with the fork), its text rendering gets broken.
+- The OSS version does not come with any preset, even wave forms. It is part of the non-OSS versions.
+
+Therefore, Vital is not very different from commercial desktop synths like Serum2 to us.
+
 ### Why don't you port {whatever name inserted} to AAP?
 
 In principle: we are not your free development resource, and things we can work on are limited. @atsushieno already owns the AAP foundation itself, UAPMD as the cross-platform host+sequencer foundation and PoC app, [ktmidi](https://github.com/atsushieno/ktmidi/) for MIDI 1.0/2.0 foundation for Kotlin Multiplatform, and still not making money. It is not already sustainable.
