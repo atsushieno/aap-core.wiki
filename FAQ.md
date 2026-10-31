@@ -61,10 +61,11 @@ I should be making money and make AAP ecosystem sustainable, but so far everythi
 
 Note that ports do not mean they are usable on all features the original projects (LV2 or JUCE) offer. We had been unable to deal with JUCE plugin UIs until v0.10.0 (because `juce_gui_basics` does not implement Android UI embedding) - we basically apply some patches to JUCE to get them working. I try not to make too many changes to make the entire ecosystem maintainable.
 
-### Are there available DAWs that support AAP?
+### Are there available DAWs and/or plugin hosts that support AAP?
 
 It is not practically usable, but there are some stuff:
 
+- [meteaurestudios/greenhouse] is a versatile plugin host that supports one instrument plugin and two effect plugins, with decent GUI support and easy-to-use parameter controls as well as a preset selector, as well as a recordable mini sequencer. It is dedicated to AAP.
 - [atsushieno/uapmd](https://github.com/atsushieno/uapmd) is the latest development effort to build a cross-platform desktop/mobile/web audio plugin host/sequencer library and application that supports AAP natively.
 - you can experience my AAP integration to [Helio Sequencer](https://helio.fm/), a JUCE-based DAW: [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio)
 
