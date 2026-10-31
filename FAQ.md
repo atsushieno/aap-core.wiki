@@ -65,7 +65,7 @@ Note that ports do not mean they are usable on all features the original project
 
 It is not practically usable, but there are some stuff:
 
-- [meteaurestudios/greenhouse] is a versatile plugin host that supports one instrument plugin and two effect plugins, with decent GUI support and easy-to-use parameter controls as well as a preset selector, as well as a recordable mini sequencer. It is dedicated to AAP.
+- [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse) is a versatile plugin host that supports one instrument plugin and two effect plugins, with decent GUI support and easy-to-use parameter controls as well as a preset selector, as well as a recordable mini sequencer. It is dedicated to AAP.
 - [atsushieno/uapmd](https://github.com/atsushieno/uapmd) is the latest development effort to build a cross-platform desktop/mobile/web audio plugin host/sequencer library and application that supports AAP natively.
 - you can experience my AAP integration to [Helio Sequencer](https://helio.fm/), a JUCE-based DAW: [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio)
 
