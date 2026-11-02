@@ -1,4 +1,8 @@
-### Android and Audio Plugins: State of Union @ ADC Japan 2026
+### Building Audio Plugin Ecosystem for Android in 2026 @ DroidKnights (en)
+
+https://speakerdeck.com/atsushieno/building-audio-plugin-ecosystem-for-android-in-2026
+
+### Android and Audio Plugins: State of Union @ ADC Japan 2026 (en)
 
 https://speakerdeck.com/atsushieno/android-and-audio-plugins-state-of-union (video recording TBA)
 
