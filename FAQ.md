@@ -38,35 +38,38 @@ AAP does not aim to just be a plugin format in-theory, but with the actual **plu
 
 AAP as of now in late 2026 is almost feature complete. We have [UAPMD](https://github.com/atsushieno/uapmd) as a reference plugin host / sequencer engine. UAPMD comes with some example projects that contain ~30 tracks of samplers, and it can play on very high-end device such as Pixel 11.
 
-Apart from features under DAW-like environment, most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, OB-Xd, Dexed, ADLplug, Odin2, Surge-XT, FigBug/Wavetable etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken as it treats MIDI outputs as MIDI inputs.)
+Apart from features under DAW-like environment, most notable feature would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, OB-Xd, Dexed, ADLplug, Odin2, Surge-XT, FigBug/Wavetable etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken as it treats MIDI outputs as MIDI inputs.)
 
 ### Where are AAP developer community people around?
 
 The closest community would be `#aap` channel on Andoid Audio Dev Discord. See [the user profile](https://github.com/atsushieno/) to find those. @atsushieno is also around TAP (theaudioprogrammer) Discord too.
 
-The GitHub repositories are the official places that handles bug reports (issues), development (pull requests), and discussions. We always welcome contributions, helps and joining development.
+The GitHub repositories are the official places that handle bug reports (issues), development (pull requests), and discussions. We always welcome contributions, helps and joining development.
 
 ### Why are you working on it? Are you making money?
 
 One of my dream is to have [generative music platform](https://atsushieno.github.io/2021/12/15/augene-ng-5.html), where audio plugins work on any environment and platform. Audio plugins are essential to music authoring. Missing audio plugin format on Android is definitely no-go.
 
-I should be making money and make AAP ecosystem sustainable, but so far everything is under development and the ecosystem is not known to be usable state. It might be for some use cases.
+I should probably be making money and make AAP ecosystem sustainable, but so far everything is under development and the ecosystem is not known to be usable state. It might be for some use cases.
 
 
 ## AAP Availability
 
-### are there already AAP plugins?
+### Are there already AAP plugins?
 
 [There are many](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts) !
 
-Note that ports do not mean they are usable on all features the original projects (LV2 or JUCE) offer. We had been unable to deal with JUCE plugin UIs until v0.10.0 (because `juce_gui_basics` does not implement Android UI embedding) - we basically apply some patches to JUCE to get them working. I try not to make too many changes to make the entire ecosystem maintainable.
+Note that ports do not try hard to get everything completely working as on desktop - we basically apply some patches to JUCE to get them working. I try not to make too many changes to make the entire ecosystem maintainable.
+
+Starting 2026, JUCE plugin UIs got working  (it was not doable because `juce_gui_basics` does not implement Android UI embedding), which brought in a lot of useful features such as presets that are selectable only on the UI.
 
 ### Are there available DAWs and/or plugin hosts that support AAP?
 
-It is not practically usable, but there are some stuff:
+Not practically usable as DAWs, but there are some stuff:
 
 - [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse) is a versatile plugin host that supports one instrument plugin and two effect plugins, with decent GUI support and easy-to-use parameter controls as well as a preset selector, as well as a recordable mini sequencer. It is dedicated to AAP.
 - [atsushieno/uapmd](https://github.com/atsushieno/uapmd) is the latest development effort to build a cross-platform desktop/mobile/web audio plugin host/sequencer library and application that supports AAP natively.
+  - For Android, usually [atsushieno/uapmd-kmp](https://github.com/atsushieno/uapmd-kmp) brings in better UX.
 - you can experience my AAP integration to [Helio Sequencer](https://helio.fm/), a JUCE-based DAW: [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio)
 
 [Tracktion Engine](https://github.com/Tracktion/tracktion_engine/) is also known to build on Android, so there are more potential. I don't really try a lot, but [a port of their DemoRunner](https://github.com/atsushieno/aap-juce-tracktion-demo-runner) might be usable.
@@ -89,11 +92,13 @@ Technically we can, but that would not meet the ideal state of the plugin ecosys
 
 For internal plugins, you can define and implement any plugin format you want that can work in-process and realtime-safe.
 
+Also, you cannot really develop and bundle highly complicated synths like Surge XT, Odin2, Owmb (sample pack app), or effects like BYOD, within your DAW app. They are huge, and it is not realistic that a DAW vendor can manage all of them by themselves.
+
 ### Why don't you port Vital to AAP?
 
 We [used have one](https://github.com/atsushieno/aap-juce-vital), but there are handful of reasons why it is not maintained:
 
-- Vital is not open source today; the only first version has the published code.
+- Vital is not open source today; the only first version has the published code. It is just like [OB-Xd](https://github.com/reales/OB-Xd) now.
 - Vital is based on a fork of JUCE6 which is too old. If we simply update to the latest JUCE and apply some diffs (to comply with the fork), its text rendering gets broken.
 - The OSS version does not come with any preset, even wave forms. It is part of the non-OSS versions.
 
