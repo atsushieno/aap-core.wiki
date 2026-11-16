@@ -26,19 +26,19 @@ On desktop PC world, there are some popular audio plugin formats:
 
 AAP is the only audio plugin format on Android as of 202x (I'd say). The reason why Android does not have any audio plugin format is that those traditional ones (VST2/3, AUv2, LV2, CLAP, ...) are designed to work only on desktop OSes (we mention more about it at [the "Rationale"](#rationale) section). Apple's AUv3 is the only exception; it is designed to work on iOS. AAP stands at similar position to AUv3.
 
-(There used to be a similar project to AAP called [AudioRoute](https://audioroute.ntrack.com/), and it has a supported DAW called n-Track Studio. But the development activity [on GitHub](https://github.com/AudioRoute/AudioRoute-SDK) has been stopped since 2021.)
+(There used to be a similar project to AAP called [AudioRoute](https://audioroute.ntrack.com/), and it has a supported DAW called n-Track Studio. But the development activity [on GitHub](https://github.com/AudioRoute/AudioRoute-SDK) has been stopped since 2021. We went far beyond that.)
 
 ### What does AAP aim as a project?
 
 There is no audio plugin format that can be used on Android. That means, all instrument plugins and effect plugins on Android are specific to certain DAWs. We want to change that, and have Android as a viable platform for audio and music creatives.
 
-AAP does not aim to just be a plugin format in-theory, but with the actual **plugins ecosystem** to use, to avoid typical "chicken and egg" problem on a plugin format. If your DAW or other audio app supports AAP, there will be already 30-ish plugin apps (as of 2025) with >500 plugins (or >100 plugins if we exclude [aap-airwindows](https://github.com/atsushieno/aap-airwindows)) that are ported from cross-platform audio plugins written in JUCE or LV2.
+AAP does not aim to just be a plugin format in-theory, but with the actual **plugins ecosystem** to use, to avoid typical "chicken and egg" problem on a plugin format. If your DAW or other audio app supports AAP, there will be already 30-ish plugin apps (as of 2025) with >100 plugins (or >500 plugins if we include [aap-airwindows](https://github.com/atsushieno/aap-airwindows)) that are ported from cross-platform audio plugins written in JUCE or LV2.
 
 ### What can we do with AAP right now?
 
-AAP is still under development, and also lacks viable products as an audio plugin format i.e. stable DAWs. However, things are partially working.
+AAP as of now in late 2026 is almost feature complete. We have [UAPMD](https://github.com/atsushieno/uapmd) as a reference plugin host / sequencer engine. UAPMD comes with some example projects that contain ~30 tracks of samplers, and it can play on very high-end device such as Pixel 11.
 
-Most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, OB-Xd, Dexed, ADLplug, Odin2, Surge-XT, FigBug/Wavetable etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken as it treats MIDI outputs as MIDI inputs.)
+Apart from features under DAW-like environment, most notable one would be `AudioPluginMidiDeviceService`. You can turn any AAP instrument plugin into Android MidiDeviceService using AAP. It would be impressive as you can use instruments like Sfizz, OB-Xd, Dexed, ADLplug, Odin2, Surge-XT, FigBug/Wavetable etc. as MIDI instruments. Install those AAP ports, and launch your favorite MIDI keyboard app or DAW that supports MIDI output. You can find new MIDI output devices for those instrument plugins. (Do not try JUCE based Android apps, like ZenBeats. JUCE Android MIDI support is completely broken as it treats MIDI outputs as MIDI inputs.)
 
 ### Where are AAP developer community people around?
 
