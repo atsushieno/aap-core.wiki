@@ -1,5 +1,9 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+AAP 0.12.2 demo screenshot
+
+<img src="https://github.com/user-attachments/assets/8ce3a790-e27c-4430-9a25-1019ee3ce7da" />
+
 aap-cmajor, which loads Cmajor's Pro54 example patch
 
 <img src="https://github.com/user-attachments/assets/77559f63-46b5-4b2c-bc28-ea4f1f836bb2" />
