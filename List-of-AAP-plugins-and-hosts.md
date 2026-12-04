@@ -37,7 +37,7 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 | [ÆLAPSE](https://github.com/smiarx/aelapse) | [aap-juce-aelapse](https://github.com/atsushieno/aap-juce-aelapse) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-aelapse status](https://github.com/atsushieno/aap-juce-aelapse/actions/workflows/actions.yml/badge.svg) |
 | [ZLEqualizer](https://github.com/ZL-Audio/ZLEqualizer) | [aap-juce-zlequalizer](https://github.com/atsushieno/aap-juce-zlequalizer) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-zlequalizer status](https://github.com/atsushieno/aap-juce-zlequalizer/actions/workflows/actions.yml/badge.svg) |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
-| [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.12.0 | 0.9.0 | JUCE* | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg) |
+| [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg)<br />uses `FetchContent` branch (7.0.12) |
 
 ## Host Apps
 
