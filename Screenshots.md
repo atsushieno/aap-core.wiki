@@ -1,5 +1,9 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+aap-juce-fablesynth (WT-1)
+
+<img src="https://github.com/user-attachments/assets/0593af61-f8b7-452a-83a3-1194d47fab86" />
+
 AAP 0.12.2 demo screenshot
 
 <img src="https://github.com/user-attachments/assets/8ce3a790-e27c-4430-9a25-1019ee3ce7da" />
