@@ -34,7 +34,7 @@
 | logging | (low quality) | (up to core) | (up to core) |
 | tracing | o | o | o |
 | offline rendering | o | N/A in LV2 | o |
-| processing tail | - | - | - |
+| processing tail | o | N/A in LV2 | o |
 | transport control | send UMP Flex Data (Tempo/TimeSig etc.) | - | - |
 | latency reports | o | o | o |
 
