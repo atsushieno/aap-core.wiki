@@ -25,17 +25,17 @@
 | state | o | o | o |
 | presets | o | o | o |
 | float parameters | o | o | o |
-| non-float parameters | - | - | - |
+| non-float parameters | - | - (N/A in AAP) | - |
 | out parameter transmits | o | o | o |
 | audio bus config | o | static (dynamic config is N/A in LV2)  | o |
 | UI controller protocol | o | (up to core) | works in general |
 | in-plugin-process UI | o (custom View, Android11+) | LV2UI has no Android UI (LV2 issue) | o (with various JUCE tweaks + app tweaks) |
-| cross-process UI | UMP sender works | (ditto) | (ditto) |
+| cross-process UI | UMP sender and receiver work | (ditto) | (ditto) |
 | logging | (low quality) | (up to core) | (up to core) |
 | tracing | o | o | o |
 | offline rendering | o | N/A in LV2 | o |
 | processing tail | o | N/A in LV2 | o |
-| transport control | send UMP Flex Data (Tempo/TimeSig etc.) | - | - |
+| transport control | send and receive UMP Flex Data (Tempo/TimeSig etc.) | - | - |
 | latency reports | o | o | o |
 
 ## Application (seealso [List of AAP plugins and hosts](https://github.com/atsushieno/aap-core/wiki/List-of-AAP-plugins-and-hosts))
