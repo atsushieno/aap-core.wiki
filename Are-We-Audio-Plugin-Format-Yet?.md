@@ -27,7 +27,7 @@
 | float parameters | o | o | o |
 | non-float parameters | - | - | - |
 | out parameter transmits | o | o | o |
-| audio bus config | o | static | o |
+| audio bus config | o | static (dynamic config is N/A in LV2)  | o |
 | UI controller protocol | o | (up to core) | works in general |
 | in-plugin-process UI | o (custom View, Android11+) | LV2UI has no Android UI (LV2 issue) | o (with various JUCE tweaks + app tweaks) |
 | cross-process UI | UMP sender works | (ditto) | (ditto) |
