@@ -43,4 +43,4 @@
 | Feature | API/Core | LV2 | JUCE | UAPMD |
 |-|-|-|-|-|
 | plugin | o | o | o | host only |
-| host | no stable API yet | lilv builds. / any portable host to mobile? | hosting API exists, [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) (awkward), [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) (normative) | no stable API yet, but common to desktop/iOS/Web. |
+| host | no stable API yet | lilv builds. / any portable host to mobile? | hosting API exists, [aap-juce-plugin-host](https://github.com/atsushieno/aap-juce-plugin-host) (awkward), [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) (normative, but super hacky) | no stable API yet, but common to desktop/iOS/Web. |
