@@ -1,5 +1,9 @@
 AAP itself is not a GUI application, but since we have ported a handful of plugins that come up with UI, we have some screenshots now.
 
+aap-juce-tone3000 on the latest greenhouse (2026/12)
+
+<img width="50%" height="50%" src="https://github.com/user-attachments/assets/5cf889a3-53f2-45ce-8aa8-c021b0c29cfd" />
+
 aap-juce-fablesynth (WT-1)
 
 <img src="https://github.com/user-attachments/assets/0593af61-f8b7-452a-83a3-1194d47fab86" />
