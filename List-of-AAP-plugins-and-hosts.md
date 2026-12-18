@@ -4,53 +4,53 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | AAP-LV2 version | build system | Notes |
 |-|-|-|-|-|-|
-| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.12.0 | 0.7.0 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
-| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.12.0 | 0.7.0 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
-| [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.12.0 | 0.7.0 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> Install aap-sfz-* apks for more SFZ files.<br />Not trivially updatable (original unmaintained) |
-| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.12.0 | 0.7.0 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
+| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.12.3 | 0.7.3 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
+| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.12.3 | 0.7.3 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
+| [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.12.3 | 0.7.3 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> Install aap-sfz-* apks for more SFZ files.<br />Not trivially updatable (original unmaintained) |
+| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.12.3 | 0.7.3 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Plugins
 
 | Original | Port | AAP version | AAP-JUCE version | UI | Notes |
 |-|-|-|-|-|-|
-| [FableSynth](https://github.com/georgi/fablesynth) | [aap-juce-fablesynth](https://github.com/atsushieno/aap-juce-fablesynth) | 0.12.3- | 0.9.3- | JUCE | ![aap-juce-fablesynth status](https://github.com/atsushieno/aap-juce-fablesynth/actions/workflows/actions.yml/badge.svg) |
-| [OWMB](https://github.com/samplaman/owmb) | [aap-juce-owmb](https://github.com/atsushieno/aap-juce-owmb) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-owmb status](https://github.com/atsushieno/aap-juce-owmb/actions/workflows/actions.yml/badge.svg) |
-| [USF2Plugin](https://github.com/atsushieno/usf2plugin) | [aap-juce-usf2plugin](https://github.com/atsushieno/aap-juce-usf2plugin) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-usf2plugin status](https://github.com/atsushieno/aap-juce-usf2plugin/actions/workflows/actions.yml/badge.svg) |
-| [vmpc-juce](https://github.com/izzyreal/vmpc-juce) | [aap-juce-vmpc](https://github.com/atsushieno/aap-juce-vmpc) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-vmpc status](https://github.com/atsushieno/aap-juce-vmpc/actions/workflows/actions.yml/badge.svg) |
-| [ysfx](https://github.com/JoepVanlier/ysfx) | [aap-juce-ysfx](https://github.com/atsushieno/aap-juce-ysfx) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-ysfx status](https://github.com/atsushieno/aap-juce-ysfx/actions/workflows/actions.yml/badge.svg) |
-| [FigBug/Wavetable](https://github.com/FigBug/Wavetable) | [aap-juce-wavetable](https://github.com/atsushieno/aap-juce-wavetable) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-wavetable status](https://github.com/atsushieno/aap-juce-wavetable/actions/workflows/actions.yml/badge.svg) |
-| [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
-| [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2/) | [aap-juce-vaporizer2](https://github.com/atsushieno/aap-juce-vaporizer2) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-vaporizer2 status](https://github.com/atsushieno/aap-juce-vaporizer2/actions/workflows/actions.yml/badge.svg) |
-| [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
-| [ADLplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) |
-| [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
-| [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
-| [OB-Xf](https://github.com/surge-synthesizer/OB-Xf) | [aap-juce-ob-xf](https://github.com/atsushieno/aap-juce-ob-xf) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-ob-xf status](https://github.com/atsushieno/aap-juce-ob-xf/actions/workflows/actions.yml/badge.svg) |
-| [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.12.0 | 0.9.0 | JUCE* | ![aap-juce-os251 status](https://github.com/atsushieno/aap-juce-os251/actions/workflows/actions.yml/badge.svg)<br />preset browser not working |
-| [TONE3000](https://github.com/tone-3000/tone3000-plugin) | [aap-juce-tone3000](https://github.com/atsushieno/aap-juce-tone3000) | 0.12.3- | 0.9.3- | JUCE | ![aap-juce-tone3000 status](https://github.com/atsushieno/aap-juce-tone3000/actions/workflows/actions.yml/badge.svg) |
-| [Dusk Audio Plugins](https://github.com/dusk-audio/dusk-audio-plugins) | [aap-juce-dusk-audio-plugins](https://github.com/atsushieno/aap-juce-dusk-audio-plugins) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-dusk-audio-plugins status](https://github.com/atsushieno/aap-juce-dusk-audio-plugins/actions/workflows/actions.yml/badge.svg)<br />It comes with a handful of plugins |
-| [Altar](https://github.com/iamlamprey/altar) | [aap-juce-altar](https://github.com/atsushieno/aap-juce-altar) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-altar status](https://github.com/atsushieno/aap-juce-altar/actions/workflows/actions.yml/badge.svg) |
-| [ÆLAPSE](https://github.com/smiarx/aelapse) | [aap-juce-aelapse](https://github.com/atsushieno/aap-juce-aelapse) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-aelapse status](https://github.com/atsushieno/aap-juce-aelapse/actions/workflows/actions.yml/badge.svg) |
-| [ZLEqualizer](https://github.com/ZL-Audio/ZLEqualizer) | [aap-juce-zlequalizer](https://github.com/atsushieno/aap-juce-zlequalizer) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-zlequalizer status](https://github.com/atsushieno/aap-juce-zlequalizer/actions/workflows/actions.yml/badge.svg) |
-| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
-| [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.12.0 | 0.9.0 | JUCE | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg)<br />uses `FetchContent` branch (7.0.12) |
+| [FableSynth](https://github.com/georgi/fablesynth) | [aap-juce-fablesynth](https://github.com/atsushieno/aap-juce-fablesynth) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-fablesynth status](https://github.com/atsushieno/aap-juce-fablesynth/actions/workflows/actions.yml/badge.svg) |
+| [OWMB](https://github.com/samplaman/owmb) | [aap-juce-owmb](https://github.com/atsushieno/aap-juce-owmb) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-owmb status](https://github.com/atsushieno/aap-juce-owmb/actions/workflows/actions.yml/badge.svg) |
+| [USF2Plugin](https://github.com/atsushieno/usf2plugin) | [aap-juce-usf2plugin](https://github.com/atsushieno/aap-juce-usf2plugin) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-usf2plugin status](https://github.com/atsushieno/aap-juce-usf2plugin/actions/workflows/actions.yml/badge.svg) |
+| [vmpc-juce](https://github.com/izzyreal/vmpc-juce) | [aap-juce-vmpc](https://github.com/atsushieno/aap-juce-vmpc) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-vmpc status](https://github.com/atsushieno/aap-juce-vmpc/actions/workflows/actions.yml/badge.svg) |
+| [ysfx](https://github.com/JoepVanlier/ysfx) | [aap-juce-ysfx](https://github.com/atsushieno/aap-juce-ysfx) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-ysfx status](https://github.com/atsushieno/aap-juce-ysfx/actions/workflows/actions.yml/badge.svg) |
+| [FigBug/Wavetable](https://github.com/FigBug/Wavetable) | [aap-juce-wavetable](https://github.com/atsushieno/aap-juce-wavetable) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-wavetable status](https://github.com/atsushieno/aap-juce-wavetable/actions/workflows/actions.yml/badge.svg) |
+| [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | [aap-juce-audible-planets](https://github.com/atsushieno/aap-juce-audible-planets) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-audible-planets status](https://github.com/atsushieno/aap-juce-audible-planets/actions/workflows/actions.yml/badge.svg) |
+| [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2/) | [aap-juce-vaporizer2](https://github.com/atsushieno/aap-juce-vaporizer2) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-vaporizer2 status](https://github.com/atsushieno/aap-juce-vaporizer2/actions/workflows/actions.yml/badge.svg) |
+| [Dexed](https://github.com/asb2m10/dexed) | [aap-juce-dexed](https://github.com/atsushieno/aap-juce-dexed) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-dexed status](https://github.com/atsushieno/aap-juce-dexed/actions/workflows/actions.yml/badge.svg) |
+| [ADLplug](https://github.com/jpcima/ADLplug) | [aap-juce-adlplug-ae](https://github.com/atsushieno/aap-juce-adlplug-ae) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-adlplug-ae status](https://github.com/atsushieno/aap-juce-adlplug-ae/actions/workflows/actions.yml/badge.svg) |
+| [Odin2](https://github.com/TheWaveWarden/odin2) | [aap-juce-odin2](https://github.com/atsushieno/aap-juce-odin2) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-odin2 status](https://github.com/atsushieno/aap-juce-odin2/actions/workflows/actions.yml/badge.svg)|
+| [Surge XT](https://github.com/surge-synthesizer/surge) | [aap-juce-surge](https://github.com/atsushieno/aap-juce-surge) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-surge status](https://github.com/atsushieno/aap-juce-surge/actions/workflows/actions.yml/badge.svg) |
+| [OB-Xf](https://github.com/surge-synthesizer/OB-Xf) | [aap-juce-ob-xf](https://github.com/atsushieno/aap-juce-ob-xf) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-ob-xf status](https://github.com/atsushieno/aap-juce-ob-xf/actions/workflows/actions.yml/badge.svg) |
+| [OS-251](https://github.com/utokusa/OS-251/) | [aap-juce-os251](https://github.com/atsushieno/aap-juce-os251) | 0.12.3 | 0.9.3 | JUCE* | ![aap-juce-os251 status](https://github.com/atsushieno/aap-juce-os251/actions/workflows/actions.yml/badge.svg)<br />preset browser not working |
+| [TONE3000](https://github.com/tone-3000/tone3000-plugin) | [aap-juce-tone3000](https://github.com/atsushieno/aap-juce-tone3000) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-tone3000 status](https://github.com/atsushieno/aap-juce-tone3000/actions/workflows/actions.yml/badge.svg) |
+| [Dusk Audio Plugins](https://github.com/dusk-audio/dusk-audio-plugins) | [aap-juce-dusk-audio-plugins](https://github.com/atsushieno/aap-juce-dusk-audio-plugins) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-dusk-audio-plugins status](https://github.com/atsushieno/aap-juce-dusk-audio-plugins/actions/workflows/actions.yml/badge.svg)<br />It comes with a handful of plugins |
+| [Altar](https://github.com/iamlamprey/altar) | [aap-juce-altar](https://github.com/atsushieno/aap-juce-altar) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-altar status](https://github.com/atsushieno/aap-juce-altar/actions/workflows/actions.yml/badge.svg) |
+| [ÆLAPSE](https://github.com/smiarx/aelapse) | [aap-juce-aelapse](https://github.com/atsushieno/aap-juce-aelapse) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-aelapse status](https://github.com/atsushieno/aap-juce-aelapse/actions/workflows/actions.yml/badge.svg) |
+| [ZLEqualizer](https://github.com/ZL-Audio/ZLEqualizer) | [aap-juce-zlequalizer](https://github.com/atsushieno/aap-juce-zlequalizer) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-zlequalizer status](https://github.com/atsushieno/aap-juce-zlequalizer/actions/workflows/actions.yml/badge.svg) |
+| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | [aap-juce-byod](https://github.com/atsushieno/aap-juce-byod) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-byod status](https://github.com/atsushieno/aap-juce-byod/actions/workflows/actions.yml/badge.svg) |
+| [Frequalizer](https://github.com/ffAudio/Frequalizer) | [aap-juce-frequalizer](https://github.com/atsushieno/aap-juce-frequalizer) | 0.12.3 | 0.9.3 | JUCE | ![aap-juce-frequalizer status](https://github.com/atsushieno/aap-juce-frequalizer/actions/workflows/actions.yml/badge.svg)<br />uses `FetchContent` branch (7.0.12) |
 
 ## Host Apps
 
 | Original | Port | AAP version | AAP-JUCE version (if used) | build system | Notes |
 |-|-|-|-|-|-|
-| [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse) | - | 0.12.0 | - | CMake | - |
-| [uapmd-kmp](https://github.com/atsushieno/uapmd-kmp) | - | 0.12.0 | - | CMake | Compose Multiplatform |
-| [UAPMD](https://github.com/atsushieno/uapmd) | - | 0.12.0 | - | CMake | ImGui |
-| AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.12.0 | 0.9.0 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
+| [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse) | - | 0.12.2+ | - | CMake | - |
+| [uapmd-kmp](https://github.com/atsushieno/uapmd-kmp) | - | 0.12.3- | - | CMake | Compose Multiplatform |
+| [UAPMD](https://github.com/atsushieno/uapmd) | - | 0.12.3- | - | CMake | ImGui |
+| AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.12.3 | 0.9.3 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
 | [Helio Sequencer](https://github.com/helio-fm/helio-sequencer) | [aap-juce-helio](https://github.com/atsushieno/aap-juce-helio) | 0.11.1 | 0.8.1 | (Projucer) | ![aap-juce-helio status](https://github.com/atsushieno/aap-juce-helio/actions/workflows/actions.yml/badge.svg) <br /> we use already generated gradle project (they exist in the original repo)<br />the latest build seems to freeze at startup |
 
 ## Miscellaneous Plugins
 
 | Original | Port | AAP version | build system | Notes |
 |-|-|-|-|-|
-| [Cmajor](https://github.com/cmajor-lang/cmajor) | [aap-cmajor](https://github.com/atsushieno/aap-cmajor) | 0.12.0 | CMake | ![aap-cmajor status](https://github.com/atsushieno/aap-cmajor/actions/workflows/actions.yml/badge.svg) |
-| [airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.12.0 | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
+| [Cmajor](https://github.com/cmajor-lang/cmajor) | [aap-cmajor](https://github.com/atsushieno/aap-cmajor) | 0.12.3 | CMake | ![aap-cmajor status](https://github.com/atsushieno/aap-cmajor/actions/workflows/actions.yml/badge.svg) |
+| [airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.12.3 | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
 
 ## Deprecated
 
