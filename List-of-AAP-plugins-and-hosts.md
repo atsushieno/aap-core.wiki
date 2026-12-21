@@ -39,7 +39,7 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | AAP-JUCE version (if used) | build system | Notes |
 |-|-|-|-|-|-|
-| [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse) | - | 0.12.2+ | - | CMake | - |
+| [meteaurestudios/greenhouse](https://github.com/meteaurestudios/greenhouse) | - | 0.12.3 | - | CMake | - |
 | [uapmd-kmp](https://github.com/atsushieno/uapmd-kmp) | - | 0.12.3- | - | CMake | Compose Multiplatform |
 | [UAPMD](https://github.com/atsushieno/uapmd) | - | 0.12.3- | - | CMake | ImGui |
 | AAP JUCE simple host | [aap-juce-simple-host](https://github.com/atsushieno/aap-juce-simple-host) | 0.12.3 | 0.9.3 | CMake | ![aap-juce-simple-host status](https://github.com/atsushieno/aap-juce-simple-host/actions/workflows/actions.yml/badge.svg) |
