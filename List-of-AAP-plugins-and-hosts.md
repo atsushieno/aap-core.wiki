@@ -4,10 +4,10 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | AAP-LV2 version | build system | Notes |
 |-|-|-|-|-|-|
-| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.12.3 | 0.7.3 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
-| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.12.3 | 0.7.3 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
-| [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.12.3 | 0.7.3 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> Install aap-sfz-* apks for more SFZ files.<br />Not trivially updatable (original unmaintained) |
-| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.12.3 | 0.7.3 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
+| [ayumi-lv2](https://github.com/atsushieno/ayumi-lv2) | [aap-lv2](https://github.com/atsushieno/aap-lv2) (example) | 0.13.0 | 0.8.0 | CMake | ![aap-lv2 status](https://github.com/atsushieno/aap-lv2/actions/workflows/actions.yml/badge.svg) |
+| [MDA-LV2](https://gitlab.com/drobilla/mda-lv2) | [aap-lv2-mda](https://github.com/atsushieno/aap-lv2-mda) | 0.13.0 | 0.8.0 | CMake | ![aap-lv2-mda status](https://github.com/atsushieno/aap-lv2-mda/actions/workflows/actions.yml/badge.svg) |
+| [Sfizz](https://github.com/sfztools/sfizz/) | [aap-lv2-sfizz](https://github.com/atsushieno/aap-lv2-sfizz) | 0.13.0 | 0.8.0 |  CMake | ![aap-lv2-sfizz status](https://github.com/atsushieno/aap-lv2-sfizz/actions/workflows/actions.yml/badge.svg) <br/> Install aap-sfz-* apks for more SFZ files.<br />Not trivially updatable (original unmaintained) |
+| [String Machine](https://github.com/jpcima/string-machine) | [aap-lv2-string-machine](https://github.com/atsushieno/aap-lv2-string-machine) | 0.13.0 | 0.8.0 | CMake | ![aap-lv2-string-machine status](https://github.com/atsushieno/aap-lv2-string-machine/actions/workflows/actions.yml/badge.svg) |
 
 ## JUCE Plugins
 
@@ -49,8 +49,8 @@ Note that the latest aap-core queries AAP "V4" plugin services, which are used o
 
 | Original | Port | AAP version | build system | Notes |
 |-|-|-|-|-|
-| [Cmajor](https://github.com/cmajor-lang/cmajor) | [aap-cmajor](https://github.com/atsushieno/aap-cmajor) | 0.12.3 | CMake | ![aap-cmajor status](https://github.com/atsushieno/aap-cmajor/actions/workflows/actions.yml/badge.svg) |
-| [airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.12.3 | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
+| [Cmajor](https://github.com/cmajor-lang/cmajor) | [aap-cmajor](https://github.com/atsushieno/aap-cmajor) | 0.13.0 | CMake | ![aap-cmajor status](https://github.com/atsushieno/aap-cmajor/actions/workflows/actions.yml/badge.svg) |
+| [airwindows](https://github.com/airwindows/airwindows) | [aap-airwindows](https://github.com/atsushieno/aap-airwindows) | 0.13.0 | CMake | ![aap-airwindows status](https://github.com/atsushieno/aap-airwindows/actions/workflows/actions.yml/badge.svg) |
 
 ## Deprecated
 
